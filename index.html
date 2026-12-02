@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Habitlore</title>
+<meta name="description" content="Habitlore: a habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Habitlore">
+<meta property="og:description" content="Habitlore: a habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.">
+<style>
+  :root {
+    --bg: #F2F2F7;
+    --card: #FFFFFF;
+    --label: #000000;
+    --label2: rgba(60, 60, 67, 0.60);
+    --separator: rgba(60, 60, 67, 0.20);
+    --tint: #2A7A57;
+    --on-tint: #FFFFFF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --card: #1C1C1E;
+      --label: #FFFFFF;
+      --label2: rgba(235, 235, 245, 0.60);
+      --separator: rgba(84, 84, 88, 0.55);
+      --tint: #5CCB97;
+      --on-tint: #062A19;
+    }
+  }
+  * { box-sizing: border-box; }
+  /* Follows the iPhone's text size in Safari; other browsers keep their default. */
+  html { font: -apple-system-body; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 16px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--label);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: max(24px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.65rem; line-height: 1.2; margin: 8px 6px 6px; }
+  .lede { font-size: 1.05rem; font-weight: 600; line-height: 1.3; margin: 0 6px 12px; }
+  .card { background: var(--card); border-radius: 24px; padding: 16px; margin: 20px 0 0; }
+  .card p { margin: 0; font-size: 0.882rem; }
+  .card p + p { margin-top: 8px; }
+  .store { margin: 16px 0 0; }
+  .store-button {
+    display: inline-block;
+    font: inherit;
+    font-size: 0.941rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    color: var(--on-tint);
+    background: var(--tint);
+    border: 0;
+    border-radius: 14px;
+    padding: 12px 20px;
+    cursor: pointer;
+  }
+  .store-button:disabled { opacity: 0.4; cursor: default; }
+  .store-note { margin-top: 8px; font-size: 0.765rem; color: var(--label2); }
+  .index { background: var(--card); border-radius: 24px; margin: 24px 0 0; padding: 0; list-style: none; overflow: hidden; }
+  .index li { position: relative; }
+  .index li + li::before { content: ""; position: absolute; top: 0; left: 16px; right: 0; border-top: 1px solid var(--separator); }
+  .index a { display: block; padding: 12px 16px; font-size: 0.882rem; text-decoration: none; color: var(--label); }
+  .index a:hover, .index a:focus-visible { color: var(--tint); }
+  article { padding: 4px 6px 0; }
+  h2 { font-size: 1rem; font-weight: 600; margin: 26px 0 4px; }
+  p { margin: 0; font-size: 0.882rem; }
+  p + p, p + ul, ul + p { margin-top: 8px; }
+  ul { margin: 0; padding-left: 20px; font-size: 0.882rem; }
+  li + li { margin-top: 4px; }
+  a { color: var(--tint); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Habitlore</h1>
+  <p class="lede">A habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.</p>
+
+  <div class="card">
+    <p>Track habits to build and habits to break, as many as you like: mark them done, count an amount, time them, or set a limit. See when a habit slips with a heatmap and patterns, mark habits from your Apple Watch and Lock Screen, and let Apple Health fill them in.</p>
+    <p class="store">
+      <button type="button" class="store-button" disabled>Get Habitlore on the App Store</button>
+    </p>
+    <p class="store-note">Needs iOS 17 or later. The Apple Watch app needs watchOS 11 or later.</p>
+  </div>
+
+  <nav aria-label="Questions">
+    <ul class="index">
+      <li><a href="#free">Is Habitlore free?</a></li>
+      <li><a href="#kept">Where are my habits kept?</a></li>
+      <li><a href="#move">How do I move my habits to a new iPhone?</a></li>
+      <li><a href="#health">How do I allow Apple Health?</a></li>
+      <li><a href="#reminders">How do reminders work?</a></li>
+      <li><a href="#screen-time">How does Screen Time work?</a></li>
+      <li><a href="#erase">How do I erase my data?</a></li>
+      <li><a href="#break">Can I take a break without losing my streaks?</a></li>
+      <li><a href="#watch">How do I use the Apple Watch app?</a></li>
+      <li><a href="#widgets">Where are the widgets, controls and Siri?</a></li>
+      <li><a href="#languages">Which languages does Habitlore speak?</a></li>
+      <li><a href="#wrong">Something’s wrong, or missing?</a></li>
+    </ul>
+  </nav>
+
+  <article>
+    <h2 id="free">Is Habitlore free?</h2>
+    <p>Yes. Habitlore is free, with no subscription, no ads and nothing to buy. Every feature is included, and there’s no limit on how many habits you track. I built it for my own habits first.</p>
+
+    <h2 id="kept">Where are my habits kept?</h2>
+    <p>On your iPhone or iPad. There’s no account and no Habitlore server, and the app has no ads, analytics or tracking. If your iPhone backs up to iCloud, that backup includes Habitlore’s data, as it does every app’s.</p>
+    <p>If you turn on iCloud Sync (Habits tab › Settings › Your Data › iCloud Sync), your habits, their days and their notes are also kept in your own private iCloud, under your Apple Account, so your other iPhones and iPads with iCloud Sync on show the same habits. I can’t see that data. iCloud Sync is off until you turn it on, and you turn it on or off on each device. Turning it off keeps your habits on the device.</p>
+    <p>The apps you pick for Screen Time never leave the device you picked them on.</p>
+
+    <h2 id="move">How do I move my habits to a new iPhone?</h2>
+    <p>Any of these:</p>
+    <ul>
+      <li><strong>iCloud Sync:</strong> turn it on on both devices, and your habits appear on the new one.</li>
+      <li><strong>Export and import:</strong> on the old iPhone, open Settings › Your Data › Export Data and save the file (to Files, AirDrop or email). On the new iPhone, pick the file in Settings › Your Data › Import Data. Import only adds: it never changes or deletes what’s already there.</li>
+      <li><strong>Your iPhone’s own backup</strong> or Quick Start moves Habitlore’s data along with your other apps.</li>
+    </ul>
+    <p>After moving, link Screen Time again in each time limit’s Edit Habit, since the apps you picked belong to the old device. If a habit reads Apple Health, iOS asks for access after Import Data; with iCloud Sync, open the habit’s Edit Habit on the new iPhone and tap Read Health on This iPhone.</p>
+
+    <h2 id="health">How do I allow Apple Health?</h2>
+    <p>When you pick a kind of data in a habit’s Apple Health row (in New Habit or Edit Habit), iOS asks for access to that kind. Habitlore reads only the kinds you link: steps, water, distances, flights climbed, exercise and mindful minutes, sleep, time in daylight, workouts, and whether an Activity ring closed. It never writes to Apple Health.</p>
+    <p>To change access later, open the Settings app › Privacy &amp; Security › Health › Habitlore. If a linked habit’s amounts stay empty, check that its kind is turned on there: iOS shows a refused kind to apps as no data.</p>
+    <p>Habitlore fills in the days from the day you linked a habit, and catches up whenever you open it. The Exercise, Stand and All Three rings and time in daylight need an Apple Watch.</p>
+
+    <h2 id="reminders">How do reminders work?</h2>
+    <p>Reminders are off until you switch on Reminder in a habit’s form, which is when iOS asks to allow notifications. A habit can have up to three reminder times, and a reminder comes only on a day the habit is still open: once it’s done, missed or skipped, the day’s reminders stay quiet.</p>
+    <p>To turn notifications off or on later, open the Settings app › Notifications › Habitlore.</p>
+
+    <h2 id="screen-time">How does Screen Time work?</h2>
+    <p>A habit to break counted in minutes, such as “at most 30 minutes a day of social apps”, can count its minutes in the apps, categories and websites you pick. Tap Screen Time in its form; the first time, iOS asks for your Face ID or passcode to allow it.</p>
+    <p>Habitlore only counts. It never blocks an app or a website. Apple tells the app when your use passes a set of steps rather than the exact minutes, so a day can read lower than the Screen Time app shows, and it updates when you open Habitlore. It needs iOS 17.4 or later, and up to 20 habits can be linked at once.</p>
+    <p>To turn off Habitlore’s access, open the Settings app › Screen Time.</p>
+
+    <h2 id="erase">How do I erase my data?</h2>
+    <p>Open Settings › Your Data › Erase All Data. It permanently deletes every habit, mark and note.</p>
+    <p>With iCloud Sync on, it erases them on all your devices and in iCloud. With iCloud Sync off, it erases this device only. Deleting the app also deletes its data from the device. To delete the copy in iCloud on its own, open the Settings app, tap your name, then iCloud, then Manage Storage, then Habitlore.</p>
+
+    <h2 id="break">Can I take a break without losing my streaks?</h2>
+    <p>Yes. Skip Today on a habit, or Settings › Today › Pause Habits for a trip: a skipped or paused day doesn’t break a streak.</p>
+
+    <h2 id="watch">How do I use the Apple Watch app?</h2>
+    <p>Install it from the Watch app on your iPhone. It shows today’s habits and marks them with a tap, and works with your iPhone: marks made while your iPhone is out of reach are sent once it’s back. Add a complication or the Smart Stack widget from your watch face.</p>
+
+    <h2 id="widgets">Where are the widgets, controls and Siri?</h2>
+    <p>Touch and hold your Home Screen or Lock Screen, tap Edit, then Add Widget, and choose Habitlore. Controls for Control Center need iOS 18. For Siri, say “Mark Read done in Habitlore”, with your habit’s name in place of Read.</p>
+
+    <h2 id="languages">Which languages does Habitlore speak?</h2>
+    <p>32: English, Catalan, Chinese (Simplified and Traditional), Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese (Brazil and Portugal), Romanian, Russian, Slovak, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese. It follows your iPhone’s language; to choose another for Habitlore alone, tap Settings › Appearance › Language, which opens Habitlore’s page in the Settings app. The Summary, written on your iPhone by Apple Intelligence, is in English only.</p>
+
+    <h2 id="wrong">Something’s wrong, or missing?</h2>
+    <p>Write to me (<a href="#contact">Contact</a>, below). It helps to say which iPhone and iOS version you have, and what you did just before.</p>
+
+    <h2 id="privacy">Privacy policy</h2>
+    <p><a href="privacy/">Privacy Policy</a>: what Habitlore keeps, where, and how to export or erase it.</p>
+
+    <h2 id="press">Press kit</h2>
+    <p><a href="press/">Press kit</a>: facts, the story and images for writing about Habitlore.</p>
+
+    <h2 id="contact">Contact</h2>
+    <p>Habitlore is made by one person, Ivan Zakharanka. Write to <a href="mailto:ivanzakharanka@gmail.com">ivanzakharanka@gmail.com</a> with a question, a problem or an idea. I read every message.</p>
+  </article>
+</main>
+</body>
+</html>
