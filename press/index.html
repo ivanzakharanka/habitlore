@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <title>Habitlore Press Kit</title>
 <meta name="description" content="Facts, the story and images for writing about Habitlore, a habit tracker for iPhone, iPad and Apple Watch.">
 <meta property="og:type" content="website">
@@ -12,155 +14,113 @@
 <link rel="canonical" href="https://ivanzakharanka.github.io/habitlore/press/">
 <link rel="icon" type="image/png" sizes="96x96" href="../images/icon-96.png">
 <link rel="apple-touch-icon" href="../images/icon-180.png">
-<style>
-  :root {
-    --bg: #F2F2F7;
-    --card: #FFFFFF;
-    --label: #000000;
-    --label2: rgba(60, 60, 67, 0.60);
-    --separator: rgba(60, 60, 67, 0.20);
-    --tint: #2A7A57;
-    --on-tint: #FFFFFF;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #000000;
-      --card: #1C1C1E;
-      --label: #FFFFFF;
-      --label2: rgba(235, 235, 245, 0.60);
-      --separator: rgba(84, 84, 88, 0.55);
-      --tint: #5CCB97;
-      --on-tint: #062A19;
-    }
-  }
-  * { box-sizing: border-box; }
-  /* Follows the iPhone's text size in Safari; other browsers keep their default. */
-  html { font: -apple-system-body; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 16px; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--label);
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    line-height: 1.45;
-  }
-  main {
-    max-width: 640px;
-    margin: 0 auto;
-    padding: max(24px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
-  }
-  h1 { font-size: 1.65rem; line-height: 1.2; margin: 8px 6px 6px; }
-  .lede { font-size: 1.05rem; font-weight: 600; line-height: 1.3; margin: 0 6px; }
-  .meta { font-size: 0.765rem; color: var(--label2); margin: 8px 6px 0; }
-  article { padding: 4px 6px 0; }
-  h2 { font-size: 1rem; font-weight: 600; margin: 26px 0 4px; }
-  h3 { font-size: 0.882rem; font-weight: 600; margin: 14px 0 4px; }
-  p { margin: 0; font-size: 0.882rem; }
-  p + p, p + ul, ul + p { margin-top: 8px; }
-  ul { margin: 0; padding-left: 20px; font-size: 0.882rem; }
-  li + li { margin-top: 4px; }
-  a { color: var(--tint); }
-  blockquote { margin: 10px 0 0; padding: 0 0 0 14px; border-left: 3px solid var(--tint); font-size: 0.882rem; }
-  blockquote p { font-style: italic; }
-  blockquote footer { font-size: 0.765rem; color: var(--label2); margin-top: 4px; }
-  .facts { background: var(--card); border-radius: 24px; margin: 8px 0 0; padding: 0; overflow: hidden; }
-  .facts div { padding: 10px 16px; position: relative; }
-  .facts div + div::before { content: ""; position: absolute; top: 0; left: 16px; right: 0; border-top: 1px solid var(--separator); }
-  .facts dt { font-size: 0.765rem; color: var(--label2); }
-  .facts dd { margin: 0; font-size: 0.882rem; overflow-wrap: anywhere; }
-  .assets ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
-  .assets li + li { margin-top: 0; }
-  .zip { display: inline-block; margin-top: 8px; font-weight: 600; }
-</style>
+<link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body class="page">
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../images/icon-96.png" width="96" height="96" alt="">Habitlore</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="../#features">Features</a>
+      <a href="../#your-data">Privacy</a>
+      <a href="../#compare">Compare</a>
+      <a href="../#questions">Questions</a>
+    </nav>
+    <a class="button" href="https://apps.apple.com/app/id6840143925">Get the app</a>
+  </div>
+</header>
+
 <main>
-  <h1>Habitlore Press Kit</h1>
-  <p class="lede">A habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.</p>
-  <p class="meta">A fact sheet to write about Habitlore from without asking. Questions are welcome (<a href="#contact">Contact</a>).</p>
+  <section class="doc-head read">
+    <p class="crumb"><a href="../">Habitlore</a></p>
+    <h1>Press Kit</h1>
+    <p class="lead">A habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.</p>
+    <p class="fineprint">A fact sheet to write about Habitlore from without asking. Questions are welcome (<a href="#contact">Contact</a>).</p>
+  </section>
 
-  <article>
-    <h2 id="what">What it is</h2>
-    <p>Habitlore is a habit tracker for iPhone, iPad and Apple Watch with everything included: habits to build and to break, amounts, timers and limits, Apple Health and Screen Time, widgets and Siri, and patterns that show when a habit slips. It’s free, with no subscription, ads, habit limit or account.</p>
-    <ul>
-      <li><strong>Shorter:</strong> A habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.</li>
-      <li><strong>Shortest:</strong> Every feature included. No catch.</li>
-    </ul>
+  <article class="read prose article">
+      <h2 id="what">What it is</h2>
+      <p>Habitlore is a habit tracker for iPhone, iPad and Apple Watch with everything included: habits to build and to break, amounts, timers and limits, Apple Health and Screen Time, widgets and Siri, and patterns that show when a habit slips. It’s free, with no subscription, ads, habit limit or account.</p>
+      <ul>
+        <li><strong>Shorter:</strong> A habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.</li>
+        <li><strong>Shortest:</strong> Every feature included. No catch.</li>
+      </ul>
 
-    <h2 id="maker">The maker</h2>
-    <p>Habitlore began as Ivan Zakharanka’s own habit tracker: a web app, used every day for months, with habits marked about ten times a day. The browser took too many taps, and the apps with the deep charts were paid, so Ivan rebuilt it for iPhone: one tap to mark a habit, and the heatmap, patterns and streaks that show when a habit slips. It’s one person’s work, made with Apple’s own frameworks and no third-party code.</p>
-    <blockquote>
-      <p>“I wanted the tracker I’d have paid for, with nothing locked away. So I built it, and made all of it free.”</p>
-      <footer>Ivan Zakharanka</footer>
-    </blockquote>
+      <h2 id="maker">The maker</h2>
+      <p>Habitlore began as Ivan Zakharanka’s own habit tracker: a web app, used every day for months, with habits marked about ten times a day. The browser took too many taps, and the apps with the deep charts were paid, so Ivan rebuilt it for iPhone: one tap to mark a habit, and the heatmap, patterns and streaks that show when a habit slips. It’s one person’s work, made with Apple’s own frameworks and no third-party code.</p>
+      <blockquote>
+        <p>“I wanted the tracker I’d have paid for, with nothing locked away. So I built it, and made all of it free.”</p>
+        <footer>Ivan Zakharanka</footer>
+      </blockquote>
 
-    <h2 id="facts">Key facts</h2>
-    <dl class="facts">
-      <div><dt>Name</dt><dd>Habitlore (on the App Store: Habitlore: Habit Tracker)</dd></div>
-      <div><dt>Developer</dt><dd>Ivan Zakharanka, an independent developer</dd></div>
-      <div><dt>Price</dt><dd>Free. No subscription, no ads, no in-app purchases, no limit on habits</dd></div>
-      <div><dt>Platforms</dt><dd>iPhone and iPad with iOS or iPadOS 17.0 or later, the iPhone Duo’s inner screen included; Apple Watch with watchOS 11 or later, working with its iPhone. There’s no Mac, Vision Pro, Android or web version</dd></div>
-      <div><dt>Languages</dt><dd>32: English, Catalan, Chinese (Simplified and Traditional), Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese (Brazil and Portugal), Romanian, Russian, Slovak, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese. The Summary is written in English only</dd></div>
-      <div><dt>Privacy</dt><dd>No account, no ads, no analytics or tracking, and no third-party code. Habits are kept on the device, with no Habitlore server. iCloud Sync is off until turned on, then keeps them in the person’s own private iCloud, which the developer can’t read. Apple Health is read only; Screen Time only counts minutes and never blocks an app</dd></div>
-      <div><dt>Release date</dt>
-        <dd>Released <time datetime="2026-12-07" data-release-date="2026-12-07">December 7, 2026</time>, worldwide except mainland China</dd>
-      </div>
-      <div><dt>Category</dt><dd>Health &amp; Fitness</dd></div>
-      <div><dt>Built with</dt><dd>Swift, SwiftUI and SwiftData; WidgetKit, ActivityKit, App Intents, HealthKit, Family Controls and DeviceActivity, CloudKit (CKSyncEngine) and Foundation Models</dd></div>
-      <div><dt>Accessibility</dt><dd>VoiceOver reads each chart as a summary; text follows Dynamic Type</dd></div>
-    </dl>
+      <h2 id="facts">Key facts</h2>
+      <dl class="facts">
+        <div><dt>Name</dt><dd>Habitlore (on the App Store: Habitlore: Habit Tracker)</dd></div>
+        <div><dt>Developer</dt><dd>Ivan Zakharanka, an independent developer</dd></div>
+        <div><dt>Price</dt><dd>Free. No subscription, no ads, no in-app purchases, no limit on habits</dd></div>
+        <div><dt>Platforms</dt><dd>iPhone and iPad with iOS or iPadOS 17.0 or later, the iPhone Duo’s inner screen included; Apple Watch with watchOS 11 or later, working with its iPhone. There’s no Mac, Vision Pro, Android or web version</dd></div>
+        <div><dt>Languages</dt><dd>32: English, Catalan, Chinese (Simplified and Traditional), Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese (Brazil and Portugal), Romanian, Russian, Slovak, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese. The Summary is written in English only</dd></div>
+        <div><dt>Privacy</dt><dd>No account, no ads, no analytics or tracking, and no third-party code. Habits are kept on the device, with no Habitlore server. iCloud Sync is off until turned on, then keeps them in the person’s own private iCloud, which the developer can’t read. Apple Health is read only; Screen Time only counts minutes and never blocks an app</dd></div>
+        <div><dt>Release date</dt>
+          <dd>Released <time datetime="2026-12-07" data-release-date="2026-12-07">December 7, 2026</time>, worldwide except mainland China</dd>
+        </div>
+        <div><dt>Category</dt><dd>Health &amp; Fitness</dd></div>
+        <div><dt>Built with</dt><dd>Swift, SwiftUI and SwiftData; WidgetKit, ActivityKit, App Intents, HealthKit, Family Controls and DeviceActivity, CloudKit (CKSyncEngine) and Foundation Models</dd></div>
+        <div><dt>Accessibility</dt><dd>VoiceOver reads each chart as a summary; text follows Dynamic Type</dd></div>
+      </dl>
 
-    <h2 id="features">Features</h2>
-    <h3>Every kind of habit, as many as you like</h3>
-    <ul>
-      <li>Habits to build and habits to break.</li>
-      <li>Mark done, count an amount (8 glasses, 10000 steps), or time it with a timer.</li>
-      <li>Daily limits (“at most 2 cups of coffee a day”) and weekly or monthly totals (“10 km a week”).</li>
-      <li>Every day, on chosen weekdays, every few days, or a number of times a week or a month.</li>
-      <li>Skip a day, or pause every habit for a trip, without breaking a streak.</li>
-      <li>Notes on a habit’s days, up to three reminders a habit, icons and colours, and Archive.</li>
-      <li>Six suggested habits to start with.</li>
-    </ul>
+      <h2 id="features">Features</h2>
+      <h3>Every kind of habit, as many as you like</h3>
+      <ul>
+        <li>Habits to build and habits to break.</li>
+        <li>Mark done, count an amount (8 glasses, 10000 steps), or time it with a timer.</li>
+        <li>Daily limits (“at most 2 cups of coffee a day”) and weekly or monthly totals (“10 km a week”).</li>
+        <li>Every day, on chosen weekdays, every few days, or a number of times a week or a month.</li>
+        <li>Skip a day, or pause every habit for a trip, without breaking a streak.</li>
+        <li>Notes on a habit’s days, up to three reminders a habit, icons and colours, and Archive.</li>
+        <li>Six suggested habits to start with.</li>
+      </ul>
 
-    <h3>See when a habit slips</h3>
-    <ul>
-      <li>A heatmap of the last 16 weeks, with a sentence naming the strongest weekday and the one a habit slips on most.</li>
-      <li>Patterns by month and year, current and best streaks, and consistency.</li>
-      <li>Pairs, which shows which habits tend to go together.</li>
-      <li>All Habits: perfect days, and a year of every habit at a glance.</li>
-      <li>A Summary of your habits, written on the iPhone by Apple Intelligence (iOS 26 and later, in English).</li>
-    </ul>
+      <h3>See when a habit slips</h3>
+      <ul>
+        <li>A heatmap of the last 16 weeks, with a sentence naming the strongest weekday and the one a habit slips on most.</li>
+        <li>Patterns by month and year, current and best streaks, and consistency.</li>
+        <li>Pairs, which shows which habits tend to go together.</li>
+        <li>All Habits: perfect days, and a year of every habit at a glance.</li>
+        <li>A Summary of your habits, written on the iPhone by Apple Intelligence (iOS 26 and later, in English).</li>
+      </ul>
 
-    <h3>Apple’s own features</h3>
-    <ul>
-      <li>An Apple Watch app with complications and a Smart Stack widget, which keeps taps made while the iPhone is out of reach.</li>
-      <li>Home Screen and Lock Screen widgets, controls (iOS 18), and a Live Activity while a timer runs.</li>
-      <li>Siri and Shortcuts, and habits in Spotlight.</li>
-      <li>Apple Health fills in steps, water, distances, flights climbed, exercise and mindful minutes, sleep and time in daylight, and marks a day done for a workout or a closed Activity ring. It’s read only.</li>
-      <li>Screen Time counts the minutes in the apps a time limit names (iOS 17.4 and later).</li>
-      <li>iCloud Sync, off until turned on, keeps an iPhone and an iPad in step.</li>
-      <li>On iPad and the iPhone Duo, each tab shows its list beside a habit.</li>
-    </ul>
+      <h3>Apple’s own features</h3>
+      <ul>
+        <li>An Apple Watch app with complications and a Smart Stack widget, which keeps taps made while the iPhone is out of reach.</li>
+        <li>Home Screen and Lock Screen widgets, controls (iOS 18), and a Live Activity while a timer runs.</li>
+        <li>Siri and Shortcuts, and habits in Spotlight.</li>
+        <li>Apple Health fills in steps, water, distances, flights climbed, exercise and mindful minutes, sleep and time in daylight, and marks a day done for a workout or a closed Activity ring. It’s read only.</li>
+        <li>Screen Time counts the minutes in the apps a time limit names (iOS 17.4 and later).</li>
+        <li>iCloud Sync, off until turned on, keeps an iPhone and an iPad in step.</li>
+        <li>On iPad and the iPhone Duo, each tab shows its list beside a habit.</li>
+      </ul>
 
-    <h3>The person’s data</h3>
-    <ul>
-      <li>Export Data and Import Data as a file, Export Spreadsheet as a CSV, and Erase All Data.</li>
-      <li>Share for AI Analysis hands chosen habits as text to an app the person picks.</li>
-    </ul>
+      <h3>The person’s data</h3>
+      <ul>
+        <li>Export Data and Import Data as a file, Export Spreadsheet as a CSV, and Erase All Data.</li>
+        <li>Share for AI Analysis hands chosen habits as text to an app the person picks.</li>
+      </ul>
 
-    <h2 id="links">Links</h2>
-    <dl class="facts">
-      <div><dt>App Store</dt>
-        <dd><a href="https://apps.apple.com/app/id6840143925">https://apps.apple.com/app/id6840143925</a></dd>
-      </div>
-      <div><dt>Website and support</dt><dd><a href="../">https://ivanzakharanka.github.io/habitlore/</a></dd></div>
-      <div><dt>Privacy policy</dt><dd><a href="../privacy/">https://ivanzakharanka.github.io/habitlore/privacy/</a></dd></div>
-      <div><dt>This press kit</dt><dd><a href="./">https://ivanzakharanka.github.io/habitlore/press/</a></dd></div>
-    </dl>
+      <h2 id="links">Links</h2>
+      <dl class="facts">
+        <div><dt>App Store</dt>
+          <dd><a href="https://apps.apple.com/app/id6840143925">https://apps.apple.com/app/id6840143925</a></dd>
+        </div>
+        <div><dt>Website and support</dt><dd><a href="../">https://ivanzakharanka.github.io/habitlore/</a></dd></div>
+        <div><dt>Privacy policy</dt><dd><a href="../privacy/">https://ivanzakharanka.github.io/habitlore/privacy/</a></dd></div>
+        <div><dt>This press kit</dt><dd><a href="./">https://ivanzakharanka.github.io/habitlore/press/</a></dd></div>
+      </dl>
 
-    <h2 id="assets">Assets</h2>
-    <div class="assets">
-      <p>Each is its own file, and all are together in one zip. Use them as they are; please don’t change the icon. There’s no separate logo or wordmark: the icon is the logo, and the name is set in the system font.</p>
-      <a class="zip" href="assets/habitlore-press-kit.zip">Download everything (zip)</a>
+      <h2 id="assets">Assets</h2>
+      <div class="assets">
+        <p>Each is its own file, and all are together in one zip. Use them as they are; please don’t change the icon. There’s no separate logo or wordmark: the icon is the logo, and the name is set in the system font.</p>
+        <a class="zip" href="assets/habitlore-press-kit.zip">Download everything (zip)</a>
       <h3>App icon, 1024 × 1024 (light, dark, tinted)</h3>
       <ul>
         <li><a href="assets/1-app-icon/habitlore-icon-dark.png">habitlore-icon-dark.png</a></li>
@@ -234,11 +194,26 @@
         <li><a href="assets/8-live-activity/habitlore-live-activity-lock-screen-en.png">habitlore-live-activity-lock-screen-en.png</a></li>
         <li><a href="assets/8-live-activity/habitlore-live-activity-watch-en.png">habitlore-live-activity-watch-en.png</a></li>
       </ul>
-    </div>
+      </div>
 
-    <h2 id="contact">Contact</h2>
-    <p>Ivan Zakharanka, <a href="mailto:ivanzakharanka@gmail.com">ivanzakharanka@gmail.com</a>. Write with questions or for an interview.</p>
+      <h2 id="contact">Contact</h2>
+      <p>Ivan Zakharanka, <a href="mailto:ivanzakharanka@gmail.com">ivanzakharanka@gmail.com</a>. Write with questions or for an interview.</p>
   </article>
 </main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Habitlore is made by one person, Ivan Zakharanka.</p>
+    <nav aria-label="More">
+      <a href="../">Habitlore</a>
+      <a href="../habitify-alternative/">Habitify alternative</a>
+      <a href="../streaks-alternative/">Streaks alternative</a>
+      <a href="../habitkit-alternative/">HabitKit alternative</a>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="../press/">Press kit</a>
+      <a href="mailto:ivanzakharanka@gmail.com">Contact</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

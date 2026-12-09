@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <title>Habitlore: Free Habit Tracker for iPhone and Apple Watch</title>
 <meta name="description" content="Habitlore is a free habit tracker for iPhone, iPad and Apple Watch: no habit limit, no subscription, no account. Widgets, Apple Health, Screen Time and streaks.">
 <link rel="canonical" href="https://ivanzakharanka.github.io/habitlore/">
@@ -26,7 +28,7 @@
   "description": "A habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.",
   "url": "https://ivanzakharanka.github.io/habitlore/",
   "image": "https://ivanzakharanka.github.io/habitlore/images/icon-512.png",
-  "screenshot": "https://ivanzakharanka.github.io/habitlore/images/shot-1.jpg",
+  "screenshot": "https://ivanzakharanka.github.io/habitlore/images/shot-2.jpg",
   "installUrl": "https://apps.apple.com/app/id6840143925",
   "operatingSystem": "iOS 17.0 or later",
   "applicationCategory": "HealthApplication",
@@ -36,130 +38,256 @@
 </script>
 </head>
 <body>
-<main>
-  <h1>Habitlore</h1>
-  <p class="lede">A free habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.</p>
-
-  <div class="card">
-    <p>Track habits to build and habits to break, as many as you like: mark them done, count an amount, time them, or set a limit. See when a habit slips with a heatmap and patterns, mark habits from your Apple Watch and Lock Screen, and let Apple Health fill them in.</p>
-    <p class="store">
-      <a class="store-button" href="https://apps.apple.com/app/id6840143925">Get Habitlore on the App Store</a>
-    </p>
-    <p class="store-note">Needs iOS 17 or later. The Apple Watch app needs watchOS 11 or later.</p>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="images/icon-96.png" width="96" height="96" alt="">Habitlore</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#your-data">Privacy</a>
+      <a href="#compare">Compare</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="button" href="https://apps.apple.com/app/id6840143925">Get the app</a>
   </div>
+</header>
 
-  <ul class="shots" aria-label="Screenshots">
-    <li><img src="images/shot-1.jpg" width="540" height="1173" alt="See which day you slip most: a habit’s current streak and its Last 16 Weeks heatmap"></li>
-    <li><img src="images/shot-2.jpg" width="540" height="1173" alt="As many habits as you like: Today with a yes/no habit, an amount, steps from Apple Health, a limit and weekly totals"></li>
-    <li><img src="images/shot-3.jpg" width="540" height="1173" loading="lazy" alt="On Apple Watch and Lock Screen: a running timer on both"></li>
-    <li><img src="images/shot-4.jpg" width="540" height="1173" loading="lazy" alt="Filled in by Apple Health: a Steps habit with its daily amounts"></li>
-    <li><img src="images/shot-5.jpg" width="540" height="1173" loading="lazy" alt="Limits for habits to break: the days a coffee habit went over its limit"></li>
-    <li><img src="images/shot-6.jpg" width="540" height="1173" loading="lazy" alt="Your whole year at a glance: perfect days and a year grid for every habit"></li>
-    <li><img src="images/shot-7.jpg" width="540" height="1173" loading="lazy" alt="Widgets on the Home Screen and controls in Control Center"></li>
-    <li><img src="images/shot-8.jpg" width="540" height="1173" loading="lazy" alt="Skip a day, keep your streak: a skipped day inside an unbroken run"></li>
-    <li><img src="images/shot-9.jpg" width="540" height="1173" loading="lazy" alt="No account, sync is optional: Settings with iCloud Sync, Export Data and Import Data"></li>
-  </ul>
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow">Habitlore for iPhone, iPad and Apple Watch</p>
+    <h1>Everything included.<br>No catch.</h1>
+    <p class="lead">A free habit tracker with no subscription, no habit limit and no account.</p>
+    <div class="actions">
+      <a class="button" href="https://apps.apple.com/app/id6840143925">Download on the App Store</a>
+      <a class="more" href="#features">See what’s inside</a>
+    </div>
+    <p class="fineprint">Needs iOS 17 or later. The Apple Watch app needs watchOS 11 or later.</p>
+    <div class="phones">
+      <div class="phone phone--side"><img src="images/shot-1.jpg" width="640" height="1390" alt="A habit called Read a book, with its current streak and its Last 16 Weeks heatmap"></div>
+      <div class="phone"><img src="images/shot-2.jpg" width="640" height="1390" fetchpriority="high" alt="Today, with a yes/no habit, an amount, steps from Apple Health, a limit and weekly totals"></div>
+      <div class="phone phone--side"><img src="images/shot-6.jpg" width="640" height="1390" alt="All Habits, with perfect days and a year grid for every habit"></div>
+    </div>
+  </section>
 
-  <article>
-    <h2 id="included">What’s included</h2>
-    <ul>
-      <li>Habits to build and habits to break, as many as you like: done or not, an amount (8 glasses), minutes with a timer, or a limit (at most 2 cups a day).</li>
-      <li>Habits every day, on chosen weekdays or every few days, and weekly or monthly targets and totals.</li>
-      <li>A Last 16 Weeks heatmap that shows when a habit slips, patterns by weekday, month and year, your best streaks, and All Habits with your perfect days.</li>
-      <li>An Apple Watch app with complications, Home Screen and Lock Screen widgets, controls and Siri.</li>
-      <li>Apple Health fills in steps, water, sleep, workouts and more, and Screen Time counts minutes in the apps you pick.</li>
-      <li>Up to three reminders a habit, Skip Today, Pause Habits for a trip, and a note on any day.</li>
-      <li>No account. iCloud Sync is off until you turn it on, and Export Data and Export Spreadsheet give you your own files.</li>
-    </ul>
+  <section id="features" class="section wrap">
+    <div class="section-head">
+      <h2>One free app.<br>Nothing to unlock.</h2>
+      <p class="lead">Every feature is there from your first habit, and you can add as many habits as you like.</p>
+    </div>
 
-    <h2 id="compare">Coming from another habit tracker?</h2>
-  </article>
-  <ul class="index">
-    <li><a href="habitify-alternative/">Habitlore and Habitify<small>Habitify’s free plan tracks 3 habits, and Apple Health and Screen Time need Pro.</small></a></li>
-    <li><a href="streaks-alternative/">Habitlore and Streaks<small>Streaks costs $5.99 and holds up to 24 habits.</small></a></li>
-    <li><a href="habitkit-alternative/">Habitlore and HabitKit<small>HabitKit’s free version tracks 4 habits and has no Apple Watch app.</small></a></li>
-  </ul>
+    <div class="bento">
+      <div class="tile tile--wide">
+        <div class="tile-text">
+          <h3>See which day you slip most.</h3>
+          <p>A Last 16 Weeks heatmap names your strongest weekday and the one a habit slips on most. Patterns by month and year, and your best streaks, sit beside it.</p>
+        </div>
+        <div class="crop"><img src="images/shot-1.jpg" width="640" height="1390" loading="lazy" alt="The Last 16 Weeks heatmap of a habit called Read a book"></div>
+      </div>
+      <div class="tile tile--dark">
+        <h3>On your wrist.</h3>
+        <p>Mark habits from your Apple Watch, even with your iPhone out of reach, and add a complication to your watch face.</p>
+        <div class="watch"><img src="images/watch-1.jpg" width="422" height="514" loading="lazy" alt="Today’s habits on Apple Watch"></div>
+      </div>
+      <div class="tile">
+        <h3>Filled in by Apple Health.</h3>
+        <p>Steps, water, sleep, workouts and Activity rings fill in by themselves.</p>
+        <div class="crop"><img src="images/shot-4.jpg" width="640" height="1390" loading="lazy" alt="A Steps habit filled in by Apple Health"></div>
+      </div>
+      <div class="tile">
+        <h3>Limits for habits to break.</h3>
+        <p>At most 2 cups of coffee a day, or 5 hours of YouTube a week. See every day you went over.</p>
+        <div class="crop"><img src="images/shot-5.jpg" width="640" height="1390" loading="lazy" alt="A coffee habit with a daily limit and the days it went over"></div>
+      </div>
+      <div class="tile">
+        <h3>Skip a day. Keep your streak.</h3>
+        <p>Skip Today, or pause every habit for a trip. A skipped or paused day doesn’t break a streak.</p>
+        <div class="crop"><img src="images/shot-8.jpg" width="640" height="1390" loading="lazy" alt="A calendar with a skipped day inside an unbroken run"></div>
+      </div>
+    </div>
 
-  <article>
-    <h2 id="questions">Questions</h2>
-  </article>
-  <nav aria-label="Questions">
-    <ul class="index">
-      <li><a href="#free">Is Habitlore free?</a></li>
-      <li><a href="#kept">Where are my habits kept?</a></li>
-      <li><a href="#move">How do I move my habits to a new iPhone?</a></li>
-      <li><a href="#health">How do I allow Apple Health?</a></li>
-      <li><a href="#reminders">How do reminders work?</a></li>
-      <li><a href="#screen-time">How does Screen Time work?</a></li>
-      <li><a href="#erase">How do I erase my data?</a></li>
-      <li><a href="#break">Can I take a break without losing my streaks?</a></li>
-      <li><a href="#watch">How do I use the Apple Watch app?</a></li>
-      <li><a href="#widgets">Where are the widgets, controls and Siri?</a></li>
-      <li><a href="#languages">Which languages does Habitlore speak?</a></li>
-      <li><a href="#wrong">Something’s wrong, or missing?</a></li>
-    </ul>
-  </nav>
+    <div class="split">
+      <div class="tile-text">
+        <h3>On your Lock Screen and Home Screen.</h3>
+        <p>Widgets, controls in Control Center, a timer in a Live Activity, and Siri: “Mark Read done in Habitlore.”</p>
+      </div>
+      <div class="crops">
+        <div class="crop"><img src="images/shot-3.jpg" width="640" height="1390" loading="lazy" alt="A running timer on the Lock Screen"></div>
+        <div class="crop"><img src="images/shot-7.jpg" width="640" height="1390" loading="lazy" alt="Habitlore widgets on the Home Screen and controls"></div>
+      </div>
+    </div>
+  </section>
 
-  <article>
-    <h2 id="free">Is Habitlore free?</h2>
-    <p>Yes. Habitlore is free, with no subscription, no ads and nothing to buy. Every feature is included, and there’s no limit on how many habits you track. I built it for my own habits first.</p>
+  <section class="section wrap" aria-labelledby="rest">
+    <div class="section-head">
+      <h2 id="rest">And everything else.</h2>
+    </div>
+    <div class="specs">
+      <div><h3>Every kind of habit</h3><p>Habits to build and habits to break: done or not, an amount (8 glasses), minutes with a timer, or a limit (at most 2 cups a day).</p></div>
+      <div><h3>Your schedule</h3><p>Every day, on chosen weekdays or every few days, and weekly or monthly targets and totals.</p></div>
+      <div><h3>Patterns and perfect days</h3><p>Patterns by weekday, month and year, your best streaks, and All Habits with your perfect days.</p></div>
+      <div><h3>Screen Time</h3><p>A habit to break counted in minutes can count your time in the apps you pick.</p></div>
+      <div><h3>Reminders and notes</h3><p>Up to three reminders a habit, quiet once the day is done, and a note on any day.</p></div>
+      <div><h3>Siri and Shortcuts</h3><p>Mark a habit, add an amount or start a timer by voice, and find habits in Spotlight.</p></div>
+      <div><h3>iPad</h3><p>On iPad, each tab shows its list beside a habit.</p></div>
+      <div><h3>32 languages</h3><p>Habitlore follows your iPhone’s language, from English to Japanese.</p></div>
+      <div><h3>Your own files</h3><p>Export Data and Export Spreadsheet whenever you like, and Import Data to bring a backup back.</p></div>
+    </div>
+  </section>
 
-    <h2 id="kept">Where are my habits kept?</h2>
-    <p>On your iPhone or iPad. There’s no account and no Habitlore server, and the app has no ads, analytics or tracking. If your iPhone backs up to iCloud, that backup includes Habitlore’s data, as it does every app’s.</p>
-    <p>If you turn on iCloud Sync (Habits tab › Settings › Your Data › iCloud Sync), your habits, their days and their notes are also kept in your own private iCloud, under your Apple Account, so your other iPhones and iPads with iCloud Sync on show the same habits. I can’t see that data. iCloud Sync is off until you turn it on, and you turn it on or off on each device. Turning it off keeps your habits on the device.</p>
-    <p>The apps you pick for Screen Time never leave the device you picked them on.</p>
+  <section id="your-data" class="section wrap">
+    <div class="section-head">
+      <h2>Your habits stay yours.</h2>
+      <p class="lead">There’s no Habitlore account or server. Your habits are kept on your iPhone, and iCloud Sync, off until you turn it on, uses your own private iCloud.</p>
+    </div>
+    <div class="trio">
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        <h3>No account</h3>
+        <p>Nothing to sign up for, and no email asked.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M4 4l16 16"/></svg>
+        <h3>No ads or tracking</h3>
+        <p>No ads, no analytics and no tracking of any kind.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
+        <h3>Yours to export or erase</h3>
+        <p>Export your habits as a file or a spreadsheet, or erase them, any time.</p>
+      </div>
+    </div>
+    <p class="center" style="margin-top: 28px;"><a class="more" href="privacy/">Read the Privacy Policy</a></p>
+  </section>
 
-    <h2 id="move">How do I move my habits to a new iPhone?</h2>
-    <p>Any of these:</p>
-    <ul>
-      <li><strong>iCloud Sync:</strong> turn it on on both devices, and your habits appear on the new one.</li>
-      <li><strong>Export and import:</strong> on the old iPhone, open Settings › Your Data › Export Data and save the file (to Files, AirDrop or email). On the new iPhone, pick the file in Settings › Your Data › Import Data. Import only adds: it never changes or deletes what’s already there.</li>
-      <li><strong>Your iPhone’s own backup</strong> or Quick Start moves Habitlore’s data along with your other apps.</li>
-    </ul>
-    <p>After moving, link Screen Time again in each time limit’s Edit Habit, since the apps you picked belong to the old device. If a habit reads Apple Health, iOS asks for access after Import Data; with iCloud Sync, open the habit’s Edit Habit on the new iPhone and tap Read Health on This iPhone.</p>
+  <section id="compare" class="section wrap">
+    <div class="section-head">
+      <h2>Coming from another<br>habit tracker?</h2>
+    </div>
+    <div class="trio">
+      <a href="habitify-alternative/">
+        <h3>Habitlore and Habitify</h3>
+        <p>Habitify’s free plan tracks 3 habits, and Apple Health and Screen Time need Pro.</p>
+        <span class="more">Compare</span>
+      </a>
+      <a href="streaks-alternative/">
+        <h3>Habitlore and Streaks</h3>
+        <p>Streaks costs $5.99 and holds up to 24 habits.</p>
+        <span class="more">Compare</span>
+      </a>
+      <a href="habitkit-alternative/">
+        <h3>Habitlore and HabitKit</h3>
+        <p>HabitKit’s free version tracks 4 habits and has no Apple Watch app.</p>
+        <span class="more">Compare</span>
+      </a>
+    </div>
+  </section>
 
-    <h2 id="health">How do I allow Apple Health?</h2>
-    <p>When you pick a kind of data in a habit’s Apple Health row (in New Habit or Edit Habit), iOS asks for access to that kind. Habitlore reads only the kinds you link: steps, water, distances, flights climbed, exercise and mindful minutes, sleep, time in daylight, workouts, and whether an Activity ring closed. It never writes to Apple Health.</p>
-    <p>To change access later, open the Settings app › Privacy &amp; Security › Health › Habitlore. If a linked habit’s amounts stay empty, check that its kind is turned on there: iOS shows a refused kind to apps as no data.</p>
-    <p>Habitlore fills in the days from the day you linked a habit, and catches up whenever you open it. The Exercise, Stand and All Three rings and time in daylight need an Apple Watch.</p>
+  <section id="questions" class="section">
+    <div class="wrap section-head">
+      <h2>Questions</h2>
+    </div>
+    <div class="read">
+      <nav aria-label="Questions">
+        <ul class="qindex">
+          <li><a href="#free">Is Habitlore free?</a></li>
+          <li><a href="#kept">Where are my habits kept?</a></li>
+          <li><a href="#move">How do I move my habits to a new iPhone?</a></li>
+          <li><a href="#health">How do I allow Apple Health?</a></li>
+          <li><a href="#reminders">How do reminders work?</a></li>
+          <li><a href="#screen-time">How does Screen Time work?</a></li>
+          <li><a href="#erase">How do I erase my data?</a></li>
+          <li><a href="#break">Can I take a break without losing my streaks?</a></li>
+          <li><a href="#watch">How do I use the Apple Watch app?</a></li>
+          <li><a href="#widgets">Where are the widgets, controls and Siri?</a></li>
+          <li><a href="#languages">Which languages does Habitlore speak?</a></li>
+          <li><a href="#wrong">Something’s wrong, or missing?</a></li>
+        </ul>
+      </nav>
 
-    <h2 id="reminders">How do reminders work?</h2>
-    <p>Reminders are off until you switch on Reminder in a habit’s form, which is when iOS asks to allow notifications. A habit can have up to three reminder times, and a reminder comes only on a day the habit is still open: once it’s done, missed or skipped, the day’s reminders stay quiet.</p>
-    <p>To turn notifications off or on later, open the Settings app › Notifications › Habitlore.</p>
+      <div class="answers prose">
+        <h3 id="free">Is Habitlore free?</h3>
+        <p>Yes. Habitlore is free, with no subscription, no ads and nothing to buy. Every feature is included, and there’s no limit on how many habits you track. I built it for my own habits first.</p>
 
-    <h2 id="screen-time">How does Screen Time work?</h2>
-    <p>A habit to break counted in minutes, such as “at most 30 minutes a day of social apps”, can count its minutes in the apps, categories and websites you pick. Tap Screen Time in its form; the first time, iOS asks for your Face ID or passcode to allow it.</p>
-    <p>Habitlore only counts. It never blocks an app or a website. Apple tells the app when your use passes a set of steps rather than the exact minutes, so a day can read lower than the Screen Time app shows, and it updates when you open Habitlore. It needs iOS 17.4 or later, and up to 20 habits can be linked at once.</p>
-    <p>To turn off Habitlore’s access, open the Settings app › Screen Time.</p>
+        <h3 id="kept">Where are my habits kept?</h3>
+        <p>On your iPhone or iPad. There’s no account and no Habitlore server, and the app has no ads, analytics or tracking. If your iPhone backs up to iCloud, that backup includes Habitlore’s data, as it does every app’s.</p>
+        <p>If you turn on iCloud Sync (Habits tab › Settings › Your Data › iCloud Sync), your habits, their days and their notes are also kept in your own private iCloud, under your Apple Account, so your other iPhones and iPads with iCloud Sync on show the same habits. I can’t see that data. iCloud Sync is off until you turn it on, and you turn it on or off on each device. Turning it off keeps your habits on the device.</p>
+        <p>The apps you pick for Screen Time never leave the device you picked them on.</p>
 
-    <h2 id="erase">How do I erase my data?</h2>
-    <p>Open Settings › Your Data › Erase All Data. It permanently deletes every habit, mark and note.</p>
-    <p>With iCloud Sync on, it erases them on all your devices and in iCloud. With iCloud Sync off, it erases this device only. Deleting the app also deletes its data from the device. To delete the copy in iCloud on its own, open the Settings app, tap your name, then iCloud, then Manage Storage, then Habitlore.</p>
+        <h3 id="move">How do I move my habits to a new iPhone?</h3>
+        <p>Any of these:</p>
+        <ul>
+          <li><strong>iCloud Sync:</strong> turn it on on both devices, and your habits appear on the new one.</li>
+          <li><strong>Export and import:</strong> on the old iPhone, open Settings › Your Data › Export Data and save the file (to Files, AirDrop or email). On the new iPhone, pick the file in Settings › Your Data › Import Data. Import only adds: it never changes or deletes what’s already there.</li>
+          <li><strong>Your iPhone’s own backup</strong> or Quick Start moves Habitlore’s data along with your other apps.</li>
+        </ul>
+        <p>After moving, link Screen Time again in each time limit’s Edit Habit, since the apps you picked belong to the old device. If a habit reads Apple Health, iOS asks for access after Import Data; with iCloud Sync, open the habit’s Edit Habit on the new iPhone and tap Read Health on This iPhone.</p>
 
-    <h2 id="break">Can I take a break without losing my streaks?</h2>
-    <p>Yes. Skip Today on a habit, or Settings › Today › Pause Habits for a trip: a skipped or paused day doesn’t break a streak.</p>
+        <h3 id="health">How do I allow Apple Health?</h3>
+        <p>When you pick a kind of data in a habit’s Apple Health row (in New Habit or Edit Habit), iOS asks for access to that kind. Habitlore reads only the kinds you link: steps, water, distances, flights climbed, exercise and mindful minutes, sleep, time in daylight, workouts, and whether an Activity ring closed. It never writes to Apple Health.</p>
+        <p>To change access later, open the Settings app › Privacy &amp; Security › Health › Habitlore. If a linked habit’s amounts stay empty, check that its kind is turned on there: iOS shows a refused kind to apps as no data.</p>
+        <p>Habitlore fills in the days from the day you linked a habit, and catches up whenever you open it. The Exercise, Stand and All Three rings and time in daylight need an Apple Watch.</p>
 
-    <h2 id="watch">How do I use the Apple Watch app?</h2>
-    <p>Install it from the Watch app on your iPhone. It shows today’s habits and marks them with a tap, and works with your iPhone: marks made while your iPhone is out of reach are sent once it’s back. Add a complication or the Smart Stack widget from your watch face.</p>
+        <h3 id="reminders">How do reminders work?</h3>
+        <p>Reminders are off until you switch on Reminder in a habit’s form, which is when iOS asks to allow notifications. A habit can have up to three reminder times, and a reminder comes only on a day the habit is still open: once it’s done, missed or skipped, the day’s reminders stay quiet.</p>
+        <p>To turn notifications off or on later, open the Settings app › Notifications › Habitlore.</p>
 
-    <h2 id="widgets">Where are the widgets, controls and Siri?</h2>
-    <p>Touch and hold your Home Screen or Lock Screen, tap Edit, then Add Widget, and choose Habitlore. Controls for Control Center need iOS 18. For Siri, say “Mark Read done in Habitlore”, with your habit’s name in place of Read.</p>
+        <h3 id="screen-time">How does Screen Time work?</h3>
+        <p>A habit to break counted in minutes, such as “at most 30 minutes a day of social apps”, can count its minutes in the apps, categories and websites you pick. Tap Screen Time in its form; the first time, iOS asks for your Face ID or passcode to allow it.</p>
+        <p>Habitlore only counts. It never blocks an app or a website. Apple tells the app when your use passes a set of steps rather than the exact minutes, so a day can read lower than the Screen Time app shows, and it updates when you open Habitlore. It needs iOS 17.4 or later, and up to 20 habits can be linked at once.</p>
+        <p>To turn off Habitlore’s access, open the Settings app › Screen Time.</p>
 
-    <h2 id="languages">Which languages does Habitlore speak?</h2>
-    <p>32: English, Catalan, Chinese (Simplified and Traditional), Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese (Brazil and Portugal), Romanian, Russian, Slovak, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese. It follows your iPhone’s language; to choose another for Habitlore alone, tap Settings › Appearance › Language, which opens Habitlore’s page in the Settings app. The Summary, written on your iPhone by Apple Intelligence, is in English only.</p>
+        <h3 id="erase">How do I erase my data?</h3>
+        <p>Open Settings › Your Data › Erase All Data. It permanently deletes every habit, mark and note.</p>
+        <p>With iCloud Sync on, it erases them on all your devices and in iCloud. With iCloud Sync off, it erases this device only. Deleting the app also deletes its data from the device. To delete the copy in iCloud on its own, open the Settings app, tap your name, then iCloud, then Manage Storage, then Habitlore.</p>
 
-    <h2 id="wrong">Something’s wrong, or missing?</h2>
-    <p>Write to me (<a href="#contact">Contact</a>, below). It helps to say which iPhone and iOS version you have, and what you did just before.</p>
+        <h3 id="break">Can I take a break without losing my streaks?</h3>
+        <p>Yes. Skip Today on a habit, or Settings › Today › Pause Habits for a trip: a skipped or paused day doesn’t break a streak.</p>
 
-    <h2 id="privacy">Privacy policy</h2>
-    <p><a href="privacy/">Privacy Policy</a>: what Habitlore keeps, where, and how to export or erase it.</p>
+        <h3 id="watch">How do I use the Apple Watch app?</h3>
+        <p>Install it from the Watch app on your iPhone. It shows today’s habits and marks them with a tap, and works with your iPhone: marks made while your iPhone is out of reach are sent once it’s back. Add a complication or the Smart Stack widget from your watch face.</p>
 
-    <h2 id="press">Press kit</h2>
-    <p><a href="press/">Press kit</a>: facts, the story and images for writing about Habitlore.</p>
+        <h3 id="widgets">Where are the widgets, controls and Siri?</h3>
+        <p>Touch and hold your Home Screen or Lock Screen, tap Edit, then Add Widget, and choose Habitlore. Controls for Control Center need iOS 18. For Siri, say “Mark Read done in Habitlore”, with your habit’s name in place of Read.</p>
 
-    <h2 id="contact">Contact</h2>
-    <p>Habitlore is made by one person, Ivan Zakharanka. Write to <a href="mailto:ivanzakharanka@gmail.com">ivanzakharanka@gmail.com</a> with a question, a problem or an idea. I read every message.</p>
-  </article>
+        <h3 id="languages">Which languages does Habitlore speak?</h3>
+        <p>32: English, Catalan, Chinese (Simplified and Traditional), Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese (Brazil and Portugal), Romanian, Russian, Slovak, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese. It follows your iPhone’s language; to choose another for Habitlore alone, tap Settings › Appearance › Language, which opens Habitlore’s page in the Settings app. The Summary, written on your iPhone by Apple Intelligence, is in English only.</p>
+
+        <h3 id="wrong">Something’s wrong, or missing?</h3>
+        <p>Write to me (<a href="#contact">Contact</a>, below). It helps to say which iPhone and iOS version you have, and what you did just before.</p>
+
+        <h3 id="privacy">Privacy policy</h3>
+        <p><a href="privacy/">Privacy Policy</a>: what Habitlore keeps, where, and how to export or erase it.</p>
+
+        <h3 id="press">Press kit</h3>
+        <p><a href="press/">Press kit</a>: facts, the story and images for writing about Habitlore.</p>
+
+        <h3 id="contact">Contact</h3>
+        <p>Habitlore is made by one person, Ivan Zakharanka. Write to <a href="mailto:ivanzakharanka@gmail.com">ivanzakharanka@gmail.com</a> with a question, a problem or an idea. I read every message.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta wrap">
+    <img src="images/icon-180.png" width="180" height="180" alt="">
+    <h2>Start with one habit.<br>Add as many as you like.</h2>
+    <div class="actions">
+      <a class="button" href="https://apps.apple.com/app/id6840143925">Download on the App Store</a>
+    </div>
+    <p class="fineprint">Free. Needs iOS 17 or later.</p>
+  </section>
 </main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Habitlore is made by one person, Ivan Zakharanka.</p>
+    <nav aria-label="More">
+      <a href="habitify-alternative/">Habitify alternative</a>
+      <a href="streaks-alternative/">Streaks alternative</a>
+      <a href="habitkit-alternative/">HabitKit alternative</a>
+      <a href="privacy/">Privacy Policy</a>
+      <a href="press/">Press kit</a>
+      <a href="mailto:ivanzakharanka@gmail.com">Contact</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

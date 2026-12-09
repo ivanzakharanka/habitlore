@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <title>Habitify Alternative: Free, No Habit Limit | Habitlore</title>
 <meta name="description" content="Habitify’s free plan tracks 3 habits. Habitlore is a free habit tracker for iPhone, iPad and Apple Watch with no habit limit, Apple Health and Screen Time.">
 <link rel="canonical" href="https://ivanzakharanka.github.io/habitlore/habitify-alternative/">
@@ -19,77 +21,102 @@
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../style.css">
 </head>
-<body>
-<main>
-  <p class="crumb"><a href="../">Habitlore</a></p>
-  <h1>A free Habitify alternative for iPhone</h1>
-  <p class="lede">Habitlore tracks as many habits as you like, with Apple Health, Screen Time and an Apple Watch app, and it’s free.</p>
-
-  <div class="card">
-    <p>Habitify’s free plan tracks 3 habits, with 1 reminder each. Since April 2026, more habits need Habitify Plus, and logging from Apple Health and Screen Time needs Pro. Habitlore has no plans and no habit limit: everything on this page is in the free app.</p>
-    <p class="store"><a class="store-button" href="https://apps.apple.com/app/id6840143925">Get Habitlore on the App Store</a></p>
-    <p class="store-note">Needs iOS 17 or later. The Apple Watch app needs watchOS 11 or later.</p>
+<body class="page">
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../images/icon-96.png" width="96" height="96" alt="">Habitlore</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="../#features">Features</a>
+      <a href="../#your-data">Privacy</a>
+      <a href="../#compare">Compare</a>
+      <a href="../#questions">Questions</a>
+    </nav>
+    <a class="button" href="https://apps.apple.com/app/id6840143925">Get the app</a>
   </div>
+</header>
 
-  <article>
-    <h2 id="compare">Habitlore and Habitify side by side</h2>
-    <div class="table">
-      <table>
-        <thead>
-          <tr><th scope="col"></th><th scope="col">Habitlore</th><th scope="col">Habitify</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">Price</th><td class="us">Free. No subscription, no ads, nothing to buy</td><td>Free plan. Plus is a yearly subscription; Pro is monthly, yearly or lifetime, with a 7-day trial</td></tr>
-          <tr><th scope="row">Habits</th><td class="us">No limit</td><td>3 on the free plan, unlimited with Plus</td></tr>
-          <tr><th scope="row">Reminders</th><td class="us">Up to 3 a habit</td><td>1 a habit on the free plan, more with Plus</td></tr>
-          <tr><th scope="row">Apple Health</th><td class="us">Free. Reads steps, water, distances, sleep, exercise and mindful minutes, workouts, Activity rings and more</td><td>Pro</td></tr>
-          <tr><th scope="row">Screen Time</th><td class="us">Free. Counts minutes in the apps you pick</td><td>Pro</td></tr>
-          <tr><th scope="row">Timers</th><td class="us">Free, with a Live Activity on the Lock Screen</td><td>Pomodoro and stopwatch timers with Pro</td></tr>
-          <tr><th scope="row">Apple Watch</th><td class="us">Yes, with complications</td><td>Yes</td></tr>
-          <tr><th scope="row">Sync</th><td class="us">iCloud Sync, off until you turn it on</td><td>Across iPhone, iPad, Mac and Apple Watch</td></tr>
-          <tr><th scope="row">Runs on</th><td class="us">iPhone, iPad, Apple Watch</td><td>iOS, Android, web and desktop</td></tr>
-        </tbody>
-      </table>
+<main>
+  <section class="page-hero wrap">
+    <div class="text">
+      <p class="crumb"><a href="../">Habitlore</a></p>
+      <h1>A free Habitify alternative for iPhone</h1>
+      <p class="lead">Habitlore tracks as many habits as you like, with Apple Health, Screen Time and an Apple Watch app, and it’s free.</p>
+      <p class="intro">Habitify’s free plan tracks 3 habits, with 1 reminder each. Since April 2026, more habits need Habitify Plus, and logging from Apple Health and Screen Time needs Pro. Habitlore has no plans and no habit limit: everything on this page is in the free app.</p>
+      <div class="actions">
+        <a class="button" href="https://apps.apple.com/app/id6840143925">Download on the App Store</a>
+      </div>
+      <p class="fineprint">Needs iOS 17 or later. The Apple Watch app needs watchOS 11 or later.</p>
     </div>
-    <p class="note">Habitify’s details come from its own pages, checked on December 9, 2026 (sources at the end). Prices differ by country.</p>
+    <div class="phone"><img src="../images/shot-4.jpg" width="640" height="1390" fetchpriority="high" alt="Habitlore’s Steps habit, filled in by Apple Health, with its daily amounts against a 10000-step target"></div>
+  </section>
 
-    <div class="shot"><img src="../images/shot-4.jpg" width="540" height="1173" loading="lazy" alt="Habitlore’s Steps habit, filled in by Apple Health, with its daily amounts against a 10000-step target"></div>
+  <article class="read prose article">
+      <h2 id="compare">Habitlore and Habitify side by side</h2>
+      <div class="table">
+        <table>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Habitlore</th><th scope="col">Habitify</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Price</th><td class="us" data-label="Habitlore">Free. No subscription, no ads, nothing to buy</td><td data-label="Habitify">Free plan. Plus is a yearly subscription; Pro is monthly, yearly or lifetime, with a 7-day trial</td></tr>
+            <tr><th scope="row">Habits</th><td class="us" data-label="Habitlore">No limit</td><td data-label="Habitify">3 on the free plan, unlimited with Plus</td></tr>
+            <tr><th scope="row">Reminders</th><td class="us" data-label="Habitlore">Up to 3 a habit</td><td data-label="Habitify">1 a habit on the free plan, more with Plus</td></tr>
+            <tr><th scope="row">Apple Health</th><td class="us" data-label="Habitlore">Free. Reads steps, water, distances, sleep, exercise and mindful minutes, workouts, Activity rings and more</td><td data-label="Habitify">Pro</td></tr>
+            <tr><th scope="row">Screen Time</th><td class="us" data-label="Habitlore">Free. Counts minutes in the apps you pick</td><td data-label="Habitify">Pro</td></tr>
+            <tr><th scope="row">Timers</th><td class="us" data-label="Habitlore">Free, with a Live Activity on the Lock Screen</td><td data-label="Habitify">Pomodoro and stopwatch timers with Pro</td></tr>
+            <tr><th scope="row">Apple Watch</th><td class="us" data-label="Habitlore">Yes, with complications</td><td data-label="Habitify">Yes</td></tr>
+            <tr><th scope="row">Sync</th><td class="us" data-label="Habitlore">iCloud Sync, off until you turn it on</td><td data-label="Habitify">Across iPhone, iPad, Mac and Apple Watch</td></tr>
+            <tr><th scope="row">Runs on</th><td class="us" data-label="Habitlore">iPhone, iPad, Apple Watch</td><td data-label="Habitify">iOS, Android, web and desktop</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Habitify’s details come from its own pages, checked on December 9, 2026 (sources at the end). Prices differ by country.</p>
 
-    <h2 id="habitify">Where Habitify is the better pick</h2>
-    <p>Habitify runs on Android, the web and desktop as well as Apple devices, and it connects to Fitbit, Strava and RescueTime. Its Pro plan has checklists and automation too. Habitlore is only for iPhone, iPad and Apple Watch, and it reads Apple Health without ever writing to it.</p>
+      <h2 id="habitify">Where Habitify is the better pick</h2>
+      <p>Habitify runs on Android, the web and desktop as well as Apple devices, and it connects to Fitbit, Strava and RescueTime. Its Pro plan has checklists and automation too. Habitlore is only for iPhone, iPad and Apple Watch, and it reads Apple Health without ever writing to it.</p>
 
-    <h2 id="included">What you get in Habitlore</h2>
-    <ul>
-      <li>Habits to build and habits to break, as many as you like: done or not, an amount (8 glasses), minutes with a timer, or a limit (at most 2 cups a day).</li>
-      <li>Habits every day, on chosen weekdays or every few days, and weekly or monthly targets and totals.</li>
-      <li>A Last 16 Weeks heatmap that shows when a habit slips, patterns by weekday, month and year, your best streaks, and All Habits with your perfect days.</li>
-      <li>An Apple Watch app with complications, Home Screen and Lock Screen widgets, controls and Siri.</li>
-      <li>Apple Health fills in steps, water, sleep, workouts and more, and Screen Time counts minutes in the apps you pick.</li>
-      <li>Up to three reminders a habit, Skip Today, Pause Habits for a trip, and a note on any day.</li>
-      <li>No account. iCloud Sync is off until you turn it on, and Export Data and Export Spreadsheet give you your own files.</li>
-    </ul>
+      <h2 id="included">What you get in Habitlore</h2>
+      <ul class="checks">
+        <li>Habits to build and habits to break, as many as you like: done or not, an amount (8 glasses), minutes with a timer, or a limit (at most 2 cups a day).</li>
+        <li>Habits every day, on chosen weekdays or every few days, and weekly or monthly targets and totals.</li>
+        <li>A Last 16 Weeks heatmap that shows when a habit slips, patterns by weekday, month and year, your best streaks, and All Habits with your perfect days.</li>
+        <li>An Apple Watch app with complications, Home Screen and Lock Screen widgets, controls and Siri.</li>
+        <li>Apple Health fills in steps, water, sleep, workouts and more, and Screen Time counts minutes in the apps you pick.</li>
+        <li>Up to three reminders a habit, Skip Today, Pause Habits for a trip, and a note on any day.</li>
+        <li>No account. iCloud Sync is off until you turn it on, and Export Data and Export Spreadsheet give you your own files.</li>
+      </ul>
 
-    <h2 id="moving">Moving from Habitify</h2>
-    <p>Habitlore can’t import Habitify’s data, so you add your habits again. If the app is empty, Today suggests six habits to start with. To bring over your recent days, open a habit on the Habits tab, tap Open Calendar and mark them there.</p>
+      <h2 id="moving">Moving from Habitify</h2>
+      <p>Habitlore can’t import Habitify’s data, so you add your habits again. If the app is empty, Today suggests six habits to start with. To bring over your recent days, open a habit on the Habits tab, tap Open Calendar and mark them there.</p>
 
-    <h2 id="free">Is Habitlore really free?</h2>
-    <p>Yes. There’s no subscription, no ads and nothing to buy, and no limit on how many habits you track. It’s one person’s app, and I built it for my own habits first.</p>
+      <h2 id="free">Is Habitlore really free?</h2>
+      <p>Yes. There’s no subscription, no ads and nothing to buy, and no limit on how many habits you track. It’s one person’s app, and I built it for my own habits first.</p>
 
-    <h2 id="account">Do I need an account?</h2>
-    <p>No. Habitlore has no account and no server of its own. Your habits are kept on your iPhone, and in your own private iCloud if you turn on iCloud Sync.</p>
+      <h2 id="account">Do I need an account?</h2>
+      <p>No. Habitlore has no account and no server of its own. Your habits are kept on your iPhone, and in your own private iCloud if you turn on iCloud Sync.</p>
 
-    <h2 id="sources">Sources</h2>
-    <ul class="sources">
-      <li><a href="https://feedback.habitify.me/changelog/new-tiered-pricing">Habitify’s Free, Plus and Pro plans</a></li>
-      <li><a href="https://apps.apple.com/us/app/id1111447047">Habitify on the App Store</a></li>
-    </ul>
-    <p class="sources">Checked on December 9, 2026. Habitify is a trademark of its owner, and Habitlore isn’t affiliated with it. If something here is out of date, write to me and I’ll fix it.</p>
+      <h2 id="sources">Sources</h2>
+      <ul class="sources">
+        <li><a href="https://feedback.habitify.me/changelog/new-tiered-pricing">Habitify’s Free, Plus and Pro plans</a></li>
+        <li><a href="https://apps.apple.com/us/app/id1111447047">Habitify on the App Store</a></li>
+      </ul>
+      <p class="sources">Checked on December 9, 2026. Habitify is a trademark of its owner, and Habitlore isn’t affiliated with it. If something here is out of date, write to me and I’ll fix it.</p>
   </article>
-
-  <footer>
-    <p><a href="../">Habitlore</a> · <a href="../streaks-alternative/">Streaks alternative</a> · <a href="../habitkit-alternative/">HabitKit alternative</a> · <a href="../privacy/">Privacy Policy</a> · <a href="../press/">Press kit</a></p>
-    <p>Habitlore is made by one person, Ivan Zakharanka. Write to <a href="mailto:ivanzakharanka@gmail.com">ivanzakharanka@gmail.com</a>.</p>
-  </footer>
 </main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Habitlore is made by one person, Ivan Zakharanka.</p>
+    <nav aria-label="More">
+      <a href="../">Habitlore</a>
+      <a href="../habitify-alternative/">Habitify alternative</a>
+      <a href="../streaks-alternative/">Streaks alternative</a>
+      <a href="../habitkit-alternative/">HabitKit alternative</a>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="../press/">Press kit</a>
+      <a href="mailto:ivanzakharanka@gmail.com">Contact</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

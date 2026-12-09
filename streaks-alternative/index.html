@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <title>Streaks Alternative: Free, No Habit Limit | Habitlore</title>
 <meta name="description" content="Streaks costs $5.99 and holds up to 24 habits. Habitlore is a free habit tracker for iPhone, iPad and Apple Watch with no habit limit and no account.">
 <link rel="canonical" href="https://ivanzakharanka.github.io/habitlore/streaks-alternative/">
@@ -19,77 +21,102 @@
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../style.css">
 </head>
-<body>
-<main>
-  <p class="crumb"><a href="../">Habitlore</a></p>
-  <h1>A free Streaks alternative for iPhone</h1>
-  <p class="lede">Habitlore does most of what Streaks does, for free and with no limit on habits.</p>
-
-  <div class="card">
-    <p>Streaks costs $5.99 once and holds up to 24 habits, on four pages of six. It won an Apple Design Award, and it has an Apple Watch app, widgets, Apple Health and Screen Time. Habitlore has those too, with no price and no habit limit.</p>
-    <p class="store"><a class="store-button" href="https://apps.apple.com/app/id6840143925">Get Habitlore on the App Store</a></p>
-    <p class="store-note">Needs iOS 17 or later. The Apple Watch app needs watchOS 11 or later.</p>
+<body class="page">
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../images/icon-96.png" width="96" height="96" alt="">Habitlore</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="../#features">Features</a>
+      <a href="../#your-data">Privacy</a>
+      <a href="../#compare">Compare</a>
+      <a href="../#questions">Questions</a>
+    </nav>
+    <a class="button" href="https://apps.apple.com/app/id6840143925">Get the app</a>
   </div>
+</header>
 
-  <article>
-    <h2 id="compare">Habitlore and Streaks side by side</h2>
-    <div class="table">
-      <table>
-        <thead>
-          <tr><th scope="col"></th><th scope="col">Habitlore</th><th scope="col">Streaks</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">Price</th><td class="us">Free. No subscription, no ads, nothing to buy</td><td>$5.99 once, no subscription</td></tr>
-          <tr><th scope="row">Habits</th><td class="us">No limit</td><td>Up to 24</td></tr>
-          <tr><th scope="row">Apple Watch</th><td class="us">Yes, with complications</td><td>Yes</td></tr>
-          <tr><th scope="row">Widgets</th><td class="us">Home Screen and Lock Screen widgets, controls, a Live Activity timer</td><td>Interactive Home Screen widgets</td></tr>
-          <tr><th scope="row">Apple Health</th><td class="us">Reads steps, water, distances, sleep, exercise and mindful minutes, workouts, Activity rings and more</td><td>Reads and writes</td></tr>
-          <tr><th scope="row">Screen Time</th><td class="us">Counts minutes in the apps you pick</td><td>Yes</td></tr>
-          <tr><th scope="row">Sync</th><td class="us">iCloud Sync, off until you turn it on</td><td>iCloud</td></tr>
-          <tr><th scope="row">Account</th><td class="us">None</td><td>None</td></tr>
-          <tr><th scope="row">Runs on</th><td class="us">iPhone, iPad, Apple Watch</td><td>iPhone, iPad, Apple Watch, Mac, Apple Vision Pro</td></tr>
-        </tbody>
-      </table>
+<main>
+  <section class="page-hero wrap">
+    <div class="text">
+      <p class="crumb"><a href="../">Habitlore</a></p>
+      <h1>A free Streaks alternative for iPhone</h1>
+      <p class="lead">Habitlore does most of what Streaks does, for free and with no limit on habits.</p>
+      <p class="intro">Streaks costs $5.99 once and holds up to 24 habits, on four pages of six. It won an Apple Design Award, and it has an Apple Watch app, widgets, Apple Health and Screen Time. Habitlore has those too, with no price and no habit limit.</p>
+      <div class="actions">
+        <a class="button" href="https://apps.apple.com/app/id6840143925">Download on the App Store</a>
+      </div>
+      <p class="fineprint">Needs iOS 17 or later. The Apple Watch app needs watchOS 11 or later.</p>
     </div>
-    <p class="note">Streaks’ details come from its App Store page and website, checked on December 9, 2026 (sources at the end). Prices differ by country.</p>
+    <div class="phone"><img src="../images/shot-1.jpg" width="640" height="1390" fetchpriority="high" alt="A Habitlore habit’s detail: the current streak and a Last 16 Weeks heatmap naming the weekday it slips most"></div>
+  </section>
 
-    <div class="shot"><img src="../images/shot-1.jpg" width="540" height="1173" loading="lazy" alt="A Habitlore habit’s detail: the current streak and a Last 16 Weeks heatmap naming the weekday it slips most"></div>
+  <article class="read prose article">
+      <h2 id="compare">Habitlore and Streaks side by side</h2>
+      <div class="table">
+        <table>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Habitlore</th><th scope="col">Streaks</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Price</th><td class="us" data-label="Habitlore">Free. No subscription, no ads, nothing to buy</td><td data-label="Streaks">$5.99 once, no subscription</td></tr>
+            <tr><th scope="row">Habits</th><td class="us" data-label="Habitlore">No limit</td><td data-label="Streaks">Up to 24</td></tr>
+            <tr><th scope="row">Apple Watch</th><td class="us" data-label="Habitlore">Yes, with complications</td><td data-label="Streaks">Yes</td></tr>
+            <tr><th scope="row">Widgets</th><td class="us" data-label="Habitlore">Home Screen and Lock Screen widgets, controls, a Live Activity timer</td><td data-label="Streaks">Interactive Home Screen widgets</td></tr>
+            <tr><th scope="row">Apple Health</th><td class="us" data-label="Habitlore">Reads steps, water, distances, sleep, exercise and mindful minutes, workouts, Activity rings and more</td><td data-label="Streaks">Reads and writes</td></tr>
+            <tr><th scope="row">Screen Time</th><td class="us" data-label="Habitlore">Counts minutes in the apps you pick</td><td data-label="Streaks">Yes</td></tr>
+            <tr><th scope="row">Sync</th><td class="us" data-label="Habitlore">iCloud Sync, off until you turn it on</td><td data-label="Streaks">iCloud</td></tr>
+            <tr><th scope="row">Account</th><td class="us" data-label="Habitlore">None</td><td data-label="Streaks">None</td></tr>
+            <tr><th scope="row">Runs on</th><td class="us" data-label="Habitlore">iPhone, iPad, Apple Watch</td><td data-label="Streaks">iPhone, iPad, Apple Watch, Mac, Apple Vision Pro</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Streaks’ details come from its App Store page and website, checked on December 9, 2026 (sources at the end). Prices differ by country.</p>
 
-    <h2 id="streaks">Where Streaks is the better pick</h2>
-    <p>Streaks has its own apps for Mac and Apple Vision Pro, and it writes to Apple Health as well as reading it. If you need either, it’s worth the $5.99. Habitlore runs on iPhone, iPad and Apple Watch, and only reads Apple Health.</p>
+      <h2 id="streaks">Where Streaks is the better pick</h2>
+      <p>Streaks has its own apps for Mac and Apple Vision Pro, and it writes to Apple Health as well as reading it. If you need either, it’s worth the $5.99. Habitlore runs on iPhone, iPad and Apple Watch, and only reads Apple Health.</p>
 
-    <h2 id="included">What you get in Habitlore</h2>
-    <ul>
-      <li>Habits to build and habits to break, as many as you like: done or not, an amount (8 glasses), minutes with a timer, or a limit (at most 2 cups a day).</li>
-      <li>Habits every day, on chosen weekdays or every few days, and weekly or monthly targets and totals.</li>
-      <li>A Last 16 Weeks heatmap that shows when a habit slips, patterns by weekday, month and year, your best streaks, and All Habits with your perfect days.</li>
-      <li>An Apple Watch app with complications, Home Screen and Lock Screen widgets, controls and Siri.</li>
-      <li>Apple Health fills in steps, water, sleep, workouts and more, and Screen Time counts minutes in the apps you pick.</li>
-      <li>Up to three reminders a habit, Skip Today, Pause Habits for a trip, and a note on any day.</li>
-      <li>No account. iCloud Sync is off until you turn it on, and Export Data and Export Spreadsheet give you your own files.</li>
-    </ul>
+      <h2 id="included">What you get in Habitlore</h2>
+      <ul class="checks">
+        <li>Habits to build and habits to break, as many as you like: done or not, an amount (8 glasses), minutes with a timer, or a limit (at most 2 cups a day).</li>
+        <li>Habits every day, on chosen weekdays or every few days, and weekly or monthly targets and totals.</li>
+        <li>A Last 16 Weeks heatmap that shows when a habit slips, patterns by weekday, month and year, your best streaks, and All Habits with your perfect days.</li>
+        <li>An Apple Watch app with complications, Home Screen and Lock Screen widgets, controls and Siri.</li>
+        <li>Apple Health fills in steps, water, sleep, workouts and more, and Screen Time counts minutes in the apps you pick.</li>
+        <li>Up to three reminders a habit, Skip Today, Pause Habits for a trip, and a note on any day.</li>
+        <li>No account. iCloud Sync is off until you turn it on, and Export Data and Export Spreadsheet give you your own files.</li>
+      </ul>
 
-    <h2 id="moving">Moving from Streaks</h2>
-    <p>Habitlore can’t import Streaks’ data, so you add your habits again. If the app is empty, Today suggests six habits to start with. To bring over your recent days, open a habit on the Habits tab, tap Open Calendar and mark them there.</p>
+      <h2 id="moving">Moving from Streaks</h2>
+      <p>Habitlore can’t import Streaks’ data, so you add your habits again. If the app is empty, Today suggests six habits to start with. To bring over your recent days, open a habit on the Habits tab, tap Open Calendar and mark them there.</p>
 
-    <h2 id="free">Is Habitlore really free?</h2>
-    <p>Yes. There’s no subscription, no ads and nothing to buy, and no limit on how many habits you track. It’s one person’s app, and I built it for my own habits first.</p>
+      <h2 id="free">Is Habitlore really free?</h2>
+      <p>Yes. There’s no subscription, no ads and nothing to buy, and no limit on how many habits you track. It’s one person’s app, and I built it for my own habits first.</p>
 
-    <h2 id="account">Do I need an account?</h2>
-    <p>No. Habitlore has no account and no server of its own. Your habits are kept on your iPhone, and in your own private iCloud if you turn on iCloud Sync.</p>
+      <h2 id="account">Do I need an account?</h2>
+      <p>No. Habitlore has no account and no server of its own. Your habits are kept on your iPhone, and in your own private iCloud if you turn on iCloud Sync.</p>
 
-    <h2 id="sources">Sources</h2>
-    <ul class="sources">
-      <li><a href="https://apps.apple.com/us/app/id963034692">Streaks on the App Store</a></li>
-      <li><a href="https://streaks.app/support/">Streaks support</a></li>
-    </ul>
-    <p class="sources">Checked on December 9, 2026. Streaks is a trademark of its owner, and Habitlore isn’t affiliated with it. If something here is out of date, write to me and I’ll fix it.</p>
+      <h2 id="sources">Sources</h2>
+      <ul class="sources">
+        <li><a href="https://apps.apple.com/us/app/id963034692">Streaks on the App Store</a></li>
+        <li><a href="https://streaks.app/support/">Streaks support</a></li>
+      </ul>
+      <p class="sources">Checked on December 9, 2026. Streaks is a trademark of its owner, and Habitlore isn’t affiliated with it. If something here is out of date, write to me and I’ll fix it.</p>
   </article>
-
-  <footer>
-    <p><a href="../">Habitlore</a> · <a href="../habitify-alternative/">Habitify alternative</a> · <a href="../habitkit-alternative/">HabitKit alternative</a> · <a href="../privacy/">Privacy Policy</a> · <a href="../press/">Press kit</a></p>
-    <p>Habitlore is made by one person, Ivan Zakharanka. Write to <a href="mailto:ivanzakharanka@gmail.com">ivanzakharanka@gmail.com</a>.</p>
-  </footer>
 </main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Habitlore is made by one person, Ivan Zakharanka.</p>
+    <nav aria-label="More">
+      <a href="../">Habitlore</a>
+      <a href="../habitify-alternative/">Habitify alternative</a>
+      <a href="../streaks-alternative/">Streaks alternative</a>
+      <a href="../habitkit-alternative/">HabitKit alternative</a>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="../press/">Press kit</a>
+      <a href="mailto:ivanzakharanka@gmail.com">Contact</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
