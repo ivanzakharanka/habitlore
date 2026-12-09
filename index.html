@@ -4,87 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>Habitlore</title>
-<meta name="description" content="Habitlore: a habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.">
+<title>Habitlore: Free Habit Tracker for iPhone and Apple Watch</title>
+<meta name="description" content="Habitlore is a free habit tracker for iPhone, iPad and Apple Watch: no habit limit, no subscription, no account. Widgets, Apple Health, Screen Time and streaks.">
+<link rel="canonical" href="https://ivanzakharanka.github.io/habitlore/">
+<link rel="icon" type="image/png" sizes="96x96" href="images/icon-96.png">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<meta name="apple-itunes-app" content="app-id=6840143925">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Habitlore">
-<meta property="og:description" content="Habitlore: a habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.">
-<style>
-  :root {
-    --bg: #F2F2F7;
-    --card: #FFFFFF;
-    --label: #000000;
-    --label2: rgba(60, 60, 67, 0.60);
-    --separator: rgba(60, 60, 67, 0.20);
-    --tint: #2A7A57;
-    --on-tint: #FFFFFF;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #000000;
-      --card: #1C1C1E;
-      --label: #FFFFFF;
-      --label2: rgba(235, 235, 245, 0.60);
-      --separator: rgba(84, 84, 88, 0.55);
-      --tint: #5CCB97;
-      --on-tint: #062A19;
-    }
-  }
-  * { box-sizing: border-box; }
-  /* Follows the iPhone's text size in Safari; other browsers keep their default. */
-  html { font: -apple-system-body; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 16px; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--label);
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    line-height: 1.45;
-  }
-  main {
-    max-width: 640px;
-    margin: 0 auto;
-    padding: max(24px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
-  }
-  h1 { font-size: 1.65rem; line-height: 1.2; margin: 8px 6px 6px; }
-  .lede { font-size: 1.05rem; font-weight: 600; line-height: 1.3; margin: 0 6px 12px; }
-  .card { background: var(--card); border-radius: 24px; padding: 16px; margin: 20px 0 0; }
-  .card p { margin: 0; font-size: 0.882rem; }
-  .card p + p { margin-top: 8px; }
-  .store { margin: 16px 0 0; }
-  .store-button {
-    display: inline-block;
-    font: inherit;
-    font-size: 0.941rem;
-    font-weight: 600;
-    line-height: 1.2;
-    text-decoration: none;
-    color: var(--on-tint);
-    background: var(--tint);
-    border: 0;
-    border-radius: 14px;
-    padding: 12px 20px;
-    cursor: pointer;
-  }
-  .store-button:disabled { opacity: 0.4; cursor: default; }
-  .store-note { margin-top: 8px; font-size: 0.765rem; color: var(--label2); }
-  .index { background: var(--card); border-radius: 24px; margin: 24px 0 0; padding: 0; list-style: none; overflow: hidden; }
-  .index li { position: relative; }
-  .index li + li::before { content: ""; position: absolute; top: 0; left: 16px; right: 0; border-top: 1px solid var(--separator); }
-  .index a { display: block; padding: 12px 16px; font-size: 0.882rem; text-decoration: none; color: var(--label); }
-  .index a:hover, .index a:focus-visible { color: var(--tint); }
-  article { padding: 4px 6px 0; }
-  h2 { font-size: 1rem; font-weight: 600; margin: 26px 0 4px; }
-  p { margin: 0; font-size: 0.882rem; }
-  p + p, p + ul, ul + p { margin-top: 8px; }
-  ul { margin: 0; padding-left: 20px; font-size: 0.882rem; }
-  li + li { margin-top: 4px; }
-  a { color: var(--tint); }
-</style>
+<meta property="og:site_name" content="Habitlore">
+<meta property="og:title" content="Habitlore: a free habit tracker for iPhone and Apple Watch">
+<meta property="og:description" content="A habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.">
+<meta property="og:url" content="https://ivanzakharanka.github.io/habitlore/">
+<meta property="og:image" content="https://ivanzakharanka.github.io/habitlore/images/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Habitlore",
+  "description": "A habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.",
+  "url": "https://ivanzakharanka.github.io/habitlore/",
+  "image": "https://ivanzakharanka.github.io/habitlore/images/icon-512.png",
+  "screenshot": "https://ivanzakharanka.github.io/habitlore/images/shot-1.jpg",
+  "installUrl": "https://apps.apple.com/app/id6840143925",
+  "operatingSystem": "iOS 17.0 or later",
+  "applicationCategory": "HealthApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Person", "name": "Ivan Zakharanka" }
+}
+</script>
 </head>
 <body>
 <main>
   <h1>Habitlore</h1>
-  <p class="lede">A habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.</p>
+  <p class="lede">A free habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.</p>
 
   <div class="card">
     <p>Track habits to build and habits to break, as many as you like: mark them done, count an amount, time them, or set a limit. See when a habit slips with a heatmap and patterns, mark habits from your Apple Watch and Lock Screen, and let Apple Health fill them in.</p>
@@ -94,6 +48,41 @@
     <p class="store-note">Needs iOS 17 or later. The Apple Watch app needs watchOS 11 or later.</p>
   </div>
 
+  <ul class="shots" aria-label="Screenshots">
+    <li><img src="images/shot-1.jpg" width="540" height="1173" alt="See which day you slip most: a habit’s current streak and its Last 16 Weeks heatmap"></li>
+    <li><img src="images/shot-2.jpg" width="540" height="1173" alt="As many habits as you like: Today with a yes/no habit, an amount, steps from Apple Health, a limit and weekly totals"></li>
+    <li><img src="images/shot-3.jpg" width="540" height="1173" loading="lazy" alt="On Apple Watch and Lock Screen: a running timer on both"></li>
+    <li><img src="images/shot-4.jpg" width="540" height="1173" loading="lazy" alt="Filled in by Apple Health: a Steps habit with its daily amounts"></li>
+    <li><img src="images/shot-5.jpg" width="540" height="1173" loading="lazy" alt="Limits for habits to break: the days a coffee habit went over its limit"></li>
+    <li><img src="images/shot-6.jpg" width="540" height="1173" loading="lazy" alt="Your whole year at a glance: perfect days and a year grid for every habit"></li>
+    <li><img src="images/shot-7.jpg" width="540" height="1173" loading="lazy" alt="Widgets on the Home Screen and controls in Control Center"></li>
+    <li><img src="images/shot-8.jpg" width="540" height="1173" loading="lazy" alt="Skip a day, keep your streak: a skipped day inside an unbroken run"></li>
+    <li><img src="images/shot-9.jpg" width="540" height="1173" loading="lazy" alt="No account, sync is optional: Settings with iCloud Sync, Export Data and Import Data"></li>
+  </ul>
+
+  <article>
+    <h2 id="included">What’s included</h2>
+    <ul>
+      <li>Habits to build and habits to break, as many as you like: done or not, an amount (8 glasses), minutes with a timer, or a limit (at most 2 cups a day).</li>
+      <li>Habits every day, on chosen weekdays or every few days, and weekly or monthly targets and totals.</li>
+      <li>A Last 16 Weeks heatmap that shows when a habit slips, patterns by weekday, month and year, your best streaks, and All Habits with your perfect days.</li>
+      <li>An Apple Watch app with complications, Home Screen and Lock Screen widgets, controls and Siri.</li>
+      <li>Apple Health fills in steps, water, sleep, workouts and more, and Screen Time counts minutes in the apps you pick.</li>
+      <li>Up to three reminders a habit, Skip Today, Pause Habits for a trip, and a note on any day.</li>
+      <li>No account. iCloud Sync is off until you turn it on, and Export Data and Export Spreadsheet give you your own files.</li>
+    </ul>
+
+    <h2 id="compare">Coming from another habit tracker?</h2>
+  </article>
+  <ul class="index">
+    <li><a href="habitify-alternative/">Habitlore and Habitify<small>Habitify’s free plan tracks 3 habits, and Apple Health and Screen Time need Pro.</small></a></li>
+    <li><a href="streaks-alternative/">Habitlore and Streaks<small>Streaks costs $5.99 and holds up to 24 habits.</small></a></li>
+    <li><a href="habitkit-alternative/">Habitlore and HabitKit<small>HabitKit’s free version tracks 4 habits and has no Apple Watch app.</small></a></li>
+  </ul>
+
+  <article>
+    <h2 id="questions">Questions</h2>
+  </article>
   <nav aria-label="Questions">
     <ul class="index">
       <li><a href="#free">Is Habitlore free?</a></li>
