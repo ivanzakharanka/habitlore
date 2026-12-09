@@ -8,6 +8,9 @@
   --line: #D2D2D7;
   --link: #0066CC;
   --accent: #2A7A57;
+  --paid: #B35400;
+  --no: #C1121F;
+  --us: rgba(42, 122, 87, 0.08);
   --button: #1D1D1F;
   --on-button: #FFFFFF;
   --dark: #000000;
@@ -30,6 +33,9 @@
     --line: #424245;
     --link: #2997FF;
     --accent: #5CCB97;
+    --paid: #FF9F0A;
+    --no: #FF6961;
+    --us: rgba(92, 203, 151, 0.12);
     --button: #F5F5F7;
     --on-button: #1D1D1F;
     --dark: #1C1C1E;
@@ -196,19 +202,46 @@ p, ul, dl { margin: 0; }
 .crumb { font-size: 0.88rem; font-weight: 600; }
 .crumb a { color: var(--accent); }
 
-/* Side-by-side tables, in a card that scrolls sideways when narrow. */
-.table { margin-top: 24px; background: var(--card); border-radius: 22px; padding: 4px 24px; overflow-x: auto; }
-table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 0.94rem; }
-th, td { text-align: left; vertical-align: top; padding: 15px 12px; }
-th:first-child { padding-left: 0; }
-thead th { font-size: 1rem; font-weight: 700; border-bottom: 1px solid var(--line); }
-tbody th { font-weight: 600; color: var(--text2); width: 22%; }
-tbody tr + tr > * { border-top: 1px solid var(--line); }
-td.us { font-weight: 600; }
-.note { margin-top: 12px !important; font-size: 0.765rem; color: var(--text2); }
 .sources, .sources a { font-size: 0.82rem; color: var(--text2); }
 .sources a { text-decoration: underline; }
 .sources li + li { margin-top: 4px !important; }
+
+/* The comparison table: Habitlore beside Habitify, Streaks and HabitKit, a mark in each cell. */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; margin-top: 32px; padding: 0; list-style: none; font-size: 0.82rem; color: var(--text2); }
+.legend li { display: flex; align-items: center; gap: 8px; }
+.legend li::before, .compare td.yes::before, .compare td.paid::before, .compare td.no::before {
+  content: ""; flex: none; display: block; width: 20px; height: 20px; background: var(--accent);
+  -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center;
+}
+.legend .yes::before, .compare td.yes::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zm-1.6 15.2-4.3-4.3 1.5-1.5 2.8 2.8 6.4-6.4 1.5 1.5z'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zm-1.6 15.2-4.3-4.3 1.5-1.5 2.8 2.8 6.4-6.4 1.5 1.5z'/%3E%3C/svg%3E"); }
+.legend .paid::before, .compare td.paid::before { background: var(--paid); -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zM8 11h8v6.5H8zm1.5 0V9a2.5 2.5 0 0 1 5 0v2h-1.5V9a1 1 0 0 0-2 0v2z'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zM8 11h8v6.5H8zm1.5 0V9a2.5 2.5 0 0 1 5 0v2h-1.5V9a1 1 0 0 0-2 0v2z'/%3E%3C/svg%3E"); }
+.legend .no::before, .compare td.no::before { background: var(--no); -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zM8.2 9.6l1.4-1.4L12 10.6l2.4-2.4 1.4 1.4L13.4 12l2.4 2.4-1.4 1.4L12 13.4l-2.4 2.4-1.4-1.4L10.6 12z'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zM8.2 9.6l1.4-1.4L12 10.6l2.4-2.4 1.4 1.4L13.4 12l2.4 2.4-1.4 1.4L12 13.4l-2.4 2.4-1.4-1.4L10.6 12z'/%3E%3C/svg%3E"); }
+.legend .na::before { content: "—"; background: none; color: var(--text2); text-align: center; line-height: 20px; }
+.compare { margin-top: 24px; background: var(--card); border-radius: 28px; overflow: hidden; box-shadow: 0 20px 50px -30px rgba(0, 0, 0, 0.25); }
+.compare table { width: 100%; min-width: 0; table-layout: fixed; border-collapse: collapse; }
+.compare col.label { width: 21%; }
+.compare thead th { padding: 30px 12px 22px; text-align: center; vertical-align: bottom; }
+.compare thead th.us { box-shadow: inset 0 4px 0 var(--accent); }
+.compare .name { display: block; font-size: 1.3rem; font-weight: 700; letter-spacing: -0.02em; }
+.compare .price { display: block; margin-top: 4px; font-size: 0.88rem; font-weight: 400; color: var(--text2); }
+.compare thead .us .price { color: var(--accent); font-weight: 600; }
+.compare tbody th { padding: 20px 12px 20px 28px; text-align: left; font-size: 1rem; font-weight: 600; color: var(--text); width: auto; }
+.compare td { padding: 20px 12px; text-align: center; vertical-align: middle; font-size: 0.82rem; line-height: 1.35; color: var(--text2); }
+.compare td.yes::before, .compare td.paid::before, .compare td.no::before { width: 26px; height: 26px; margin: 0 auto 8px; }
+.compare td.paid { color: var(--paid); font-weight: 500; }
+.compare td.no { color: var(--no); font-weight: 500; }
+.compare td.na::before { content: "—"; display: block; font-size: 1.3rem; line-height: 26px; color: var(--text2); opacity: 0.6; }
+.compare .plain td { font-size: 0.88rem; color: var(--text); }
+.compare tbody tr { border-top: 1px solid var(--line); }
+.compare tbody tr > * { border-top: 0; }
+.compare .us { background: var(--us); }
+.compare-note { margin-top: 14px; text-align: center; font-size: 0.765rem; color: var(--text2); }
+.compare-note a { color: var(--text2); text-decoration: underline; }
+.picks { margin-top: 72px; }
+.picks > h3 { text-align: center; font-size: 1.65rem; font-weight: 700; }
+.picks .trio { margin-top: 28px; }
+.picks .trio h3 { margin-top: 0; }
 
 /* The privacy policy's three points. */
 .summary { margin-top: 36px; background: var(--card); border-radius: 22px; list-style: none; padding: 4px 24px; }
@@ -274,18 +307,24 @@ blockquote footer { margin-top: 10px; color: var(--text2); }
   .split .crop { width: min(220px, 42vw); height: 360px; }
   .split .crop + .crop { height: 320px; }
   .qindex { columns: 1; padding: 4px 20px; }
+  /* The comparison table: each row's heading over four narrow cells, the apps named once on top. */
+  .compare { border-radius: 22px; }
+  .compare table, .compare thead, .compare tbody { display: block; }
+  .compare colgroup { display: none; }
+  .compare tr { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .compare thead td { display: none; }
+  .compare thead th { padding: 18px 4px 12px; }
+  .compare .name { font-size: 0.88rem; }
+  .compare .price { font-size: 0.7rem; }
+  .compare tbody th { grid-column: 1 / -1; padding: 14px 14px 0; font-size: 0.94rem; }
+  .compare td { padding: 10px 4px 14px; font-size: 0.7rem; }
+  .compare td.yes::before, .compare td.paid::before, .compare td.no::before { width: 22px; height: 22px; margin-bottom: 6px; }
+  .compare td.na::before { line-height: 22px; font-size: 1.1rem; }
+  .compare .plain td { font-size: 0.7rem; }
+  .legend { gap: 8px 16px; font-size: 0.765rem; }
+  .picks { margin-top: 56px; }
   .checks { grid-template-columns: minmax(0, 1fr); }
   .page-hero { flex-direction: column; align-items: stretch; gap: 48px; }
   .page-hero .phone { flex: none; width: min(260px, 70vw); margin: 0 auto; }
-  /* Each row of a side-by-side table becomes its heading over the two apps' cells. */
-  .table { padding: 4px 18px; }
-  .table table, .table tbody { display: block; min-width: 0; }
-  .table thead { display: none; }
-  .table tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; padding: 16px 0; }
-  .table tbody tr + tr { border-top: 1px solid var(--line); }
-  .table tbody tr + tr > * { border-top: 0; }
-  .table tbody th { grid-column: 1 / -1; width: auto; padding: 0 0 8px; color: var(--text); font-size: 1rem; }
-  .table td { padding: 0; }
-  .table td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 0.706rem; font-weight: 600; color: var(--text2); }
   .footer .wrap { flex-direction: column; }
 }

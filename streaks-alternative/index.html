@@ -51,26 +51,104 @@
   </section>
 
   <article class="read prose article">
-      <h2 id="compare">Habitlore and Streaks side by side</h2>
-      <div class="table">
-        <table>
-          <thead>
-            <tr><th scope="col"></th><th scope="col">Habitlore</th><th scope="col">Streaks</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">Price</th><td class="us" data-label="Habitlore">Free. No subscription, no ads, nothing to buy</td><td data-label="Streaks">$5.99 once, no subscription</td></tr>
-            <tr><th scope="row">Habits</th><td class="us" data-label="Habitlore">No limit</td><td data-label="Streaks">Up to 24</td></tr>
-            <tr><th scope="row">Apple Watch</th><td class="us" data-label="Habitlore">Yes, with complications</td><td data-label="Streaks">Yes</td></tr>
-            <tr><th scope="row">Widgets</th><td class="us" data-label="Habitlore">Home Screen and Lock Screen widgets, controls, a Live Activity timer</td><td data-label="Streaks">Interactive Home Screen widgets</td></tr>
-            <tr><th scope="row">Apple Health</th><td class="us" data-label="Habitlore">Reads steps, water, distances, sleep, exercise and mindful minutes, workouts, Activity rings and more</td><td data-label="Streaks">Reads and writes</td></tr>
-            <tr><th scope="row">Screen Time</th><td class="us" data-label="Habitlore">Counts minutes in the apps you pick</td><td data-label="Streaks">Yes</td></tr>
-            <tr><th scope="row">Sync</th><td class="us" data-label="Habitlore">iCloud Sync, off until you turn it on</td><td data-label="Streaks">iCloud</td></tr>
-            <tr><th scope="row">Account</th><td class="us" data-label="Habitlore">None</td><td data-label="Streaks">None</td></tr>
-            <tr><th scope="row">Runs on</th><td class="us" data-label="Habitlore">iPhone, iPad, Apple Watch</td><td data-label="Streaks">iPhone, iPad, Apple Watch, Mac, Apple Vision Pro</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="note">Streaks’ details come from its App Store page and website, checked on December 9, 2026 (sources at the end). Prices differ by country.</p>
+      <h2 id="compare">How Habitlore compares with Streaks</h2>
+    <!-- The one comparison table, put in place of its marker by tools/site/publish.sh on the
+         home page and the three comparison pages. Facts only from each app's own pages
+         (docs/app-store/comparison-pages.md); a cell its pages don't settle is "na". -->
+    <ul class="legend" aria-label="What the marks mean">
+      <li class="yes">Included</li>
+      <li class="paid">Needs a paid plan</li>
+      <li class="no">Not available</li>
+      <li class="na">Not stated on its pages</li>
+    </ul>
+    <div class="compare">
+      <table>
+        <caption class="vh">Habitlore, Habitify, Streaks and HabitKit compared</caption>
+        <colgroup><col class="label"><col><col><col><col></colgroup>
+        <thead>
+          <tr>
+            <td></td>
+            <th scope="col" class="us"><span class="name">Habitlore</span><span class="price">Free</span></th>
+            <th scope="col"><span class="name">Habitify</span><span class="price">Free plan, Plus and Pro</span></th>
+            <th scope="col"><span class="name">Streaks</span><span class="price">$5.99 once</span></th>
+            <th scope="col"><span class="name">HabitKit</span><span class="price">Free plan and Pro</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Habits</th>
+            <td class="us yes"><span class="vh">Included: </span>Unlimited</td>
+            <td class="paid"><span class="vh">Needs a paid plan: </span>3 free, more with Plus</td>
+            <td class="yes"><span class="vh">Included: </span>Up to 24</td>
+            <td class="paid"><span class="vh">Needs a paid plan: </span>4 free, more with Pro</td>
+          </tr>
+          <tr>
+            <th scope="row">Reminders a habit</th>
+            <td class="us yes"><span class="vh">Included: </span>Up to 3</td>
+            <td class="paid"><span class="vh">Needs a paid plan: </span>1 free, more with Plus</td>
+            <td class="na"><span class="vh">Not stated</span></td>
+            <td class="paid"><span class="vh">Needs a paid plan: </span>1 free, 3 with Pro</td>
+          </tr>
+          <tr>
+            <th scope="row">Apple Watch app</th>
+            <td class="us yes"><span class="vh">Included: </span>With complications</td>
+            <td class="yes"><span class="vh">Included</span></td>
+            <td class="yes"><span class="vh">Included</span></td>
+            <td class="no"><span class="vh">Not available: </span>Not even with Pro</td>
+          </tr>
+          <tr>
+            <th scope="row">Home Screen widgets</th>
+            <td class="us yes"><span class="vh">Included: </span>And Lock Screen, controls</td>
+            <td class="na"><span class="vh">Not stated</span></td>
+            <td class="yes"><span class="vh">Included: </span>Interactive</td>
+            <td class="paid"><span class="vh">Needs a paid plan: </span>With Pro</td>
+          </tr>
+          <tr>
+            <th scope="row">Charts and statistics</th>
+            <td class="us yes"><span class="vh">Included: </span>Heatmap, patterns, year grids</td>
+            <td class="na"><span class="vh">Not stated</span></td>
+            <td class="na"><span class="vh">Not stated</span></td>
+            <td class="paid"><span class="vh">Needs a paid plan: </span>With Pro</td>
+          </tr>
+          <tr>
+            <th scope="row">Apple Health</th>
+            <td class="us yes"><span class="vh">Included: </span>Steps, sleep, workouts, rings</td>
+            <td class="paid"><span class="vh">Needs a paid plan: </span>With Pro</td>
+            <td class="yes"><span class="vh">Included: </span>Reads and writes</td>
+            <td class="na"><span class="vh">Not stated</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Screen Time</th>
+            <td class="us yes"><span class="vh">Included: </span>Counts minutes in apps</td>
+            <td class="paid"><span class="vh">Needs a paid plan: </span>With Pro</td>
+            <td class="yes"><span class="vh">Included</span></td>
+            <td class="na"><span class="vh">Not stated</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Timer</th>
+            <td class="us yes"><span class="vh">Included: </span>With a Live Activity</td>
+            <td class="paid"><span class="vh">Needs a paid plan: </span>With Pro</td>
+            <td class="na"><span class="vh">Not stated</span></td>
+            <td class="na"><span class="vh">Not stated</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Sync between devices</th>
+            <td class="us yes"><span class="vh">Included: </span>iCloud Sync</td>
+            <td class="yes"><span class="vh">Included</span></td>
+            <td class="yes"><span class="vh">Included: </span>iCloud</td>
+            <td class="no"><span class="vh">Not available: </span>Daily backup only</td>
+          </tr>
+          <tr class="plain">
+            <th scope="row">Runs on</th>
+            <td class="us">iPhone, iPad, Apple Watch</td>
+            <td>iOS, Android, web, desktop</td>
+            <td>iPhone, iPad, Apple Watch, Mac, Vision Pro</td>
+            <td>iPhone, Android</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="compare-note">Checked on December 9, 2026, on each app’s own pages: Habitify’s <a href="https://feedback.habitify.me/changelog/new-tiered-pricing">plans</a> and <a href="https://apps.apple.com/us/app/id1111447047">App Store page</a>, Streaks’ <a href="https://apps.apple.com/us/app/id963034692">App Store page</a> and <a href="https://streaks.app/support/">support</a>, HabitKit’s <a href="https://habitkit.app/help/billing-and-premium/what-habitkit-pro-unlocks">Pro page</a> and <a href="https://www.habitkit.app/">website</a>. Prices differ by country. Habitify, Streaks and HabitKit are trademarks of their owners, and Habitlore isn’t affiliated with them.</p>
 
       <h2 id="streaks">Where Streaks is the better pick</h2>
       <p>Streaks has its own apps for Mac and Apple Vision Pro, and it writes to Apple Health as well as reading it. If you need either, it’s worth the $5.99. Habitlore runs on iPhone, iPad and Apple Watch, and only reads Apple Health.</p>
