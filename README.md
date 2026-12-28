@@ -2,6 +2,6 @@
 
 Public pages for Habitlore, a local-only habit tracker for iPhone.
 
-- Privacy policy: https://ivanzakharanka.github.io/habitlore/privacy/
+- Privacy policy: https://habitlore.com/privacy/
 
-The app links to that address, and App Store Connect uses it too, so keep the page at `privacy/index.html`. When the policy changes, update the "Last updated" date on the page.
+Keep the page at `privacy/index.html` so the app and App Store Connect links continue to work after the domain migration. When the policy changes, update the "Last updated" date on the page.
