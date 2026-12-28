@@ -17,8 +17,10 @@
 <meta property="og:title" content="Habitlore: a free habit tracker for iPhone and Apple Watch">
 <meta property="og:description" content="A habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.">
 <meta property="og:url" content="https://habitlore.com/">
-<meta property="og:image" content="https://habitlore.com/images/icon-512.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://habitlore.com/images/link.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
@@ -28,7 +30,7 @@
   "description": "A habit tracker for iPhone, iPad and Apple Watch, every feature included, no account.",
   "url": "https://habitlore.com/",
   "image": "https://habitlore.com/images/icon-512.png",
-  "screenshot": "https://habitlore.com/images/shot-2.jpg",
+  "screenshot": "https://habitlore.com/images/hero.jpg",
   "installUrl": "https://apps.apple.com/app/id6840143925",
   "operatingSystem": "iOS 17.0 or later",
   "applicationCategory": "HealthApplication",
@@ -53,18 +55,16 @@
 
 <main>
   <section class="hero wrap">
-    <p class="eyebrow">Habitlore for iPhone, iPad and Apple Watch</p>
-    <h1>Everything included.<br>No catch.</h1>
-    <p class="lead">A free habit tracker with no subscription, no habit limit and no account.</p>
-    <div class="actions">
-      <a class="button" href="https://apps.apple.com/app/id6840143925">Download on the App Store</a>
-      <a class="more" href="#features">See what’s inside</a>
-    </div>
-    <p class="fineprint">Needs iOS 17 or later. The Apple Watch app needs watchOS 11 or later.</p>
-    <div class="phones">
-      <div class="phone phone--side"><img src="images/shot-1.jpg" width="640" height="1390" alt="A habit called Read a book, with its current streak and its Last 16 Weeks heatmap"></div>
-      <div class="phone"><img src="images/shot-2.jpg" width="640" height="1390" fetchpriority="high" alt="Today, with a yes/no habit, an amount, steps from Apple Health, a limit and weekly totals"></div>
-      <div class="phone phone--side"><img src="images/shot-6.jpg" width="640" height="1390" alt="All Habits, with perfect days and a year grid for every habit"></div>
+    <div class="art-card hero-card">
+      <picture class="art"><source media="(max-width: 734px)" srcset="images/hero-small.jpg" width="1170" height="3000"><img src="images/hero.jpg" width="2128" height="2240" fetchpriority="high" alt="Habitlore on four iPhones and an Apple Watch: a reading habit’s streak and heatmap, Today with 8 of 11 habits done, a timer on the Lock Screen, and All Habits"></picture>
+      <p class="eyebrow">Habitlore for iPhone, iPad and Apple Watch</p>
+      <h1>Everything included.<br><span class="mint">No catch.</span></h1>
+      <p class="lead">A free habit tracker with no subscription, no habit limit and no account.</p>
+      <div class="actions">
+        <a class="button" href="https://apps.apple.com/app/id6840143925">Download on the App Store</a>
+        <a class="more" href="#features">See what’s inside</a>
+      </div>
+      <p class="fineprint">Needs iOS 17 or later. The Apple Watch app needs watchOS 11 or later.</p>
     </div>
   </section>
 
@@ -75,43 +75,35 @@
     </div>
 
     <div class="bento">
-      <div class="tile tile--wide">
-        <div class="tile-text">
-          <h3>See which day you slip most.</h3>
-          <p>A Last 16 Weeks heatmap names your strongest weekday and the one a habit slips on most. Patterns by month and year, and your best streaks, sit beside it.</p>
-        </div>
-        <div class="crop"><img src="images/shot-1.jpg" width="640" height="1390" loading="lazy" alt="The Last 16 Weeks heatmap of a habit called Read a book"></div>
+      <div class="art-card tile tile--wide">
+        <picture class="art"><source media="(max-width: 734px)" srcset="images/heatmap-small.jpg" width="1170" height="2580"><img src="images/heatmap.jpg" width="1440" height="1120" loading="lazy" alt="The Last 16 Weeks heatmap of a habit called Read a book, naming Fridays as its strongest day and Saturdays as the one it slips on"></picture>
+        <h3>See which day <span class="mint">you slip most.</span></h3>
+        <p>A Last 16 Weeks heatmap names your strongest weekday and the one a habit slips on most. Patterns by month and year, and your best streaks, sit beside it.</p>
       </div>
-      <div class="tile tile--dark">
-        <h3>On your wrist.</h3>
+      <div class="art-card tile tile--watch">
+        <picture class="art"><img src="images/watch.jpg" width="1170" height="2580" loading="lazy" alt="Today’s habits on Apple Watch, with a timer running"></picture>
+        <h3>On your <span class="mint">wrist.</span></h3>
         <p>Mark habits from your Apple Watch, even with your iPhone out of reach, and add a complication to your watch face.</p>
-        <div class="watch"><img src="images/watch-1.jpg" width="422" height="514" loading="lazy" alt="Today’s habits on Apple Watch"></div>
       </div>
-      <div class="tile">
-        <h3>Filled in by Apple Health.</h3>
+      <div class="art-card tile">
+        <picture class="art"><img src="images/health.jpg" width="1170" height="2580" loading="lazy" alt="A Steps habit filled in by Apple Health, with 30 days of steps in a chart"></picture>
+        <h3>Filled in by <span class="mint">Apple Health.</span></h3>
         <p>Steps, water, sleep, workouts and Activity rings fill in by themselves.</p>
-        <div class="crop"><img src="images/shot-4.jpg" width="640" height="1390" loading="lazy" alt="A Steps habit filled in by Apple Health"></div>
       </div>
-      <div class="tile">
-        <h3>Limits for habits to break.</h3>
+      <div class="art-card tile">
+        <picture class="art"><img src="images/limits.jpg" width="1170" height="2580" loading="lazy" alt="A coffee habit with a daily limit, the days over it in red"></picture>
+        <h3>Limits for <span class="mint">habits to break.</span></h3>
         <p>At most 2 cups of coffee a day, or 5 hours of YouTube a week. See every day you went over.</p>
-        <div class="crop"><img src="images/shot-5.jpg" width="640" height="1390" loading="lazy" alt="A coffee habit with a daily limit and the days it went over"></div>
       </div>
-      <div class="tile">
-        <h3>Skip a day. Keep your streak.</h3>
+      <div class="art-card tile">
+        <picture class="art"><img src="images/skip.jpg" width="1170" height="2580" loading="lazy" alt="A calendar with a skipped day inside an unbroken run"></picture>
+        <h3>Skip a day. <span class="mint">Keep your streak.</span></h3>
         <p>Skip Today, or pause every habit for a trip. A skipped or paused day doesn’t break a streak.</p>
-        <div class="crop"><img src="images/shot-8.jpg" width="640" height="1390" loading="lazy" alt="A calendar with a skipped day inside an unbroken run"></div>
       </div>
-    </div>
-
-    <div class="split">
-      <div class="tile-text">
-        <h3>On your Lock Screen and Home Screen.</h3>
+      <div class="art-card tile tile--full">
+        <picture class="art"><source media="(max-width: 734px)" srcset="images/screens-small.jpg" width="1170" height="2700"><img src="images/screens.jpg" width="2128" height="1280" loading="lazy" alt="A running timer on the Lock Screen, Habitlore’s widgets and controls on the Home Screen, and the Apple Watch app"></picture>
+        <h3>On your Lock Screen <span class="mint">and Home Screen.</span></h3>
         <p>Widgets, controls in Control Center, a timer in a Live Activity, and Siri: “Mark Read done in Habitlore.”</p>
-      </div>
-      <div class="crops">
-        <div class="crop"><img src="images/shot-3.jpg" width="640" height="1390" loading="lazy" alt="A running timer on the Lock Screen"></div>
-        <div class="crop"><img src="images/shot-7.jpg" width="640" height="1390" loading="lazy" alt="Habitlore widgets on the Home Screen and controls"></div>
       </div>
     </div>
   </section>
